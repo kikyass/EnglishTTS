@@ -90,7 +90,7 @@ For modular use, serve the directory over HTTPS or localhost according to the ap
 
 The source package includes `cloudflare-worker.js`, `wrangler.toml`, and Node and Python build scripts. The Cloudflare ZIP uploader does not support this Wrangler project. For browser-only deployment, put the source tree in a GitHub or GitLab repository, then connect the existing Worker under **Settings → Builds**. Set the root directory to the repository root, the build command to `npm run build`, and the deploy command to `npx wrangler deploy`. Cloudflare Workers Builds then builds `dist/` and deploys the Worker without a Windows machine. This is Cloudflare's supported Git-connected build flow. `wrangler.toml` routes both `/api/model/*` and `/api/kokoro/*` through the Worker before static assets.
 
-For a terminal-based deployment, run `npm run build` and then `npx wrangler deploy` from this directory. Static files are built into `dist/`; the two model endpoints proxy only their fixed allowlists from Hugging Face. Neither endpoint accepts arbitrary upstream URLs. The Wrangler project is named `voice` to match `voice.johnny13tl.workers.dev`; change `name` in `wrangler.toml` only if deploying under a different Worker name.
+For a terminal-based deployment, run `npm run build` and then `npx wrangler deploy` from this directory. Static files are built into `dist/`; the two model endpoints proxy only their fixed allowlists from Hugging Face. Neither endpoint accepts arbitrary upstream URLs. The Wrangler project targets the existing `englishhtts` Worker shown in the Cloudflare dashboard; change `name` in `wrangler.toml` only if deploying under a different Worker name.
 
 ## Existing regression checks
 

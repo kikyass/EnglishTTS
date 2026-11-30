@@ -1,0 +1,729 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#081426">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="description" content="Global TV Voice Studio. Open-weight Vietnamese and English text-to-speech, generated on-device.">
+<title>Global TV · Voice Studio V5.46.0 — English &amp; Vietnamese Voice-Over</title>
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+:root{color-scheme:dark;--bg:#06101d;--panel:#0d1e31;--panel2:#11243a;--line:#26415a;--text:#f5f7fc;--muted:#adbed1;--gold:#f0c472;--cyan:#6fd2db;--good:#61dfb7;--bad:#ff9da1;--r:18px}*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}body{margin:0;min-height:100dvh;background:radial-gradient(ellipse 760px 480px at 50% -140px,#173d62 0,transparent 86%),var(--bg);font-family:system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',sans-serif;color:var(--text);line-height:1.5}button,textarea,select,input{font:inherit}button{touch-action:manipulation;-webkit-tap-highlight-color:transparent}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:2px solid var(--gold);outline-offset:3px}.app{width:min(780px,100%);margin:auto;padding:20px 16px 50px;padding-bottom:calc(48px + env(safe-area-inset-bottom))}.brand{display:flex;gap:13px;align-items:center;padding:7px 2px 18px}.brandmark{height:47px;width:47px;border:1.5px solid var(--gold);color:var(--gold);font-weight:900;font-size:17px;display:flex;justify-content:center;align-items:center;border-radius:14px;box-shadow:inset 0 0 22px #f5c47517;background:#13283e}.brand h1{margin:0;font-size:20px;letter-spacing:.045em;line-height:1.12}.brand small{display:block;color:var(--gold);font-size:10px;font-weight:700;letter-spacing:.19em;margin-top:6px}.top-chip{margin-left:auto;border:1px solid #3e5871;color:#d7e6f6;border-radius:18px;font-size:11px;padding:5px 8px;font-weight:700;white-space:nowrap}.hero{padding:16px 18px 18px;background:linear-gradient(110deg,#193a54,#0c2139);border:1px solid #365673;border-radius:var(--r);margin-bottom:14px;position:relative;overflow:hidden}.hero:after{content:'';position:absolute;width:155px;height:155px;right:-64px;top:-57px;border:1px solid #f0c47245;border-radius:50%;box-shadow:0 0 0 24px #f0c47208,0 0 0 47px #f0c47208;pointer-events:none}.eyebrow{font-size:11px;font-weight:800;color:var(--gold);letter-spacing:.13em}.hero h2{font-size:clamp(24px,5.6vw,32px);margin:6px 0;line-height:1.22;letter-spacing:-.02em}.hero p{font-size:13px;margin:0;color:#d6e3ef;max-width:550px}.panel{background:var(--panel);border:1px solid var(--line);padding:17px;border-radius:var(--r);margin-bottom:14px;box-shadow:0 12px 24px #00000012}.panel-title{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 12px}.panel-title strong{font-size:15px}.hint{font-size:12px;color:var(--muted)}.tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:5px;background:#061524;border:1px solid #23405a;border-radius:14px;margin:0 0 14px}.tab{padding:11px 8px;border-radius:11px;border:0;background:transparent;color:#b6c8d9;font-size:13px;font-weight:800;min-height:50px}.tab.active{background:#25435b;color:#fff;box-shadow:inset 0 0 0 1px #52738e}.tab.active.ai{background:#4b3d2b;color:#ffe1aa;box-shadow:inset 0 0 0 1px #c49d53}.label{display:block;font-size:12px;letter-spacing:.025em;font-weight:800;margin-bottom:8px;color:#eaf0f8}.editor{width:100%;min-height:152px;resize:vertical;background:#061727;color:#fff;border:1px solid #405a70;border-radius:13px;padding:14px;font-size:16px;line-height:1.65;outline:0}.editor:focus{border-color:var(--gold);box-shadow:0 0 0 2px #f0c47217}.editor::placeholder{color:#7894aa}.editor-tools{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:8px 0 0}.sample-buttons{display:flex;gap:7px;flex-wrap:wrap}.pill{border:1px solid #3c556d;border-radius:22px;padding:7px 11px;min-height:36px;background:#172d43;color:#d3e5f4;font-size:12px;font-weight:700}.character{font-size:11px;color:#90a7bd}.actions{display:grid;grid-template-columns:1fr auto auto;gap:8px;margin-top:14px}.mainbtn,.control,.subbtn{border-radius:12px;border:1px solid transparent;min-height:54px;cursor:pointer;font-weight:800}.mainbtn{color:#172332;background:linear-gradient(135deg,#ffdc95,#dbab54);font-size:17px;box-shadow:0 6px 20px #cfa34c18}.mainbtn:disabled,.control:disabled,.subbtn:disabled{opacity:.48;cursor:wait}.control{background:#20374d;color:#ecf5ff;padding:0 16px;font-size:13px;border-color:#355371}.subbtn{background:#183b4e;color:#c0f3ef;border-color:#3e7180;padding:11px 13px;font-size:13px}.compact{display:flex;flex-wrap:wrap;align-items:center;gap:10px}.field{margin-top:14px}.select{appearance:none;width:100%;background:#10243a;color:#f0f6ff;border:1px solid #3c566e;border-radius:11px;padding:12px 40px 12px 12px;min-height:48px;font-size:14px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='%23d7e6f1' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center}.range-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.range-row{display:flex;align-items:center;gap:8px}.range-row input{width:100%;min-width:0;accent-color:#f0c472}.range-row output{width:48px;flex:none;text-align:right;color:var(--gold);font-size:12px;font-weight:800}.notice{padding:12px 13px;border-radius:12px;background:#172d44;border:1px solid #37506b;color:#c8d9e8;font-size:12px;white-space:pre-line;line-height:1.5;margin-top:12px}.notice.good{background:#12362f;border-color:#31745f;color:#bdf5df}.notice.warn{background:#3b3020;border-color:#806036;color:#ffdaa2}.notice.bad{background:#3c2429;border-color:#804451;color:#ffc2c6}.engine{display:flex;gap:9px;align-items:center;font-size:12px;color:#bed3e3}.dot{width:9px;height:9px;background:#e7aa4a;border-radius:100%;box-shadow:0 0 9px #e7aa4a44;flex:none}.dot.good{background:#52ddae;box-shadow:0 0 12px #52ddae66}.dot.bad{background:#ff9098}.helper{background:#071b2b;border-left:3px solid var(--gold);border-radius:10px;padding:12px 13px;font-size:12px;color:#d7e7f2;margin-top:13px}.helper b{color:#ffdfa4}.helper a,.footer a{color:#8ce5e8}.helper ol{margin:7px 0 2px;padding-left:22px}.helper li{padding:2px 0}.hidden{display:none!important}.advanced{margin-top:16px}.advanced summary{cursor:pointer;color:#c6dfef;font-size:13px;padding:10px 0;font-weight:800}.advanced p{font-size:12px;color:var(--muted)}.micro{font-size:11px;color:#99b1c5}.audio-bar{display:flex;gap:8px;height:19px;align-items:center;margin-top:12px;overflow:hidden}.audio-bar i{height:6px;width:5px;border-radius:5px;background:#6b91a4;opacity:.55;transition:height .1s}.audio-bar.active i{background:#dcb66c;opacity:1;animation:pulse .9s ease-in-out infinite alternate}.audio-bar.active i:nth-child(3n){animation-delay:.28s}.audio-bar.active i:nth-child(4n){animation-delay:.16s}@keyframes pulse{from{height:5px}to{height:19px}}.ai-header{display:flex;align-items:center;gap:7px;color:#ffdc91;font-size:13px;font-weight:900}.license{background:#352a22;color:#f5d3ad;border:1px solid #7b5c41;border-radius:11px;padding:10px;font-size:12px;margin:12px 0}.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}.ai-steps{font-size:12px;color:#b3cce0;display:flex;flex-wrap:wrap;gap:6px;margin:13px 0}.ai-steps span{background:#132b40;border:1px solid #34546b;border-radius:8px;padding:5px 8px}.ai-steps span.on{border-color:#52ab91;background:#15362e;color:#9cf0ca}.progress{height:8px;background:#13283b;border-radius:10px;overflow:hidden;margin:10px 0 4px;border:1px solid #2c465a}.progress>span{height:100%;display:block;background:linear-gradient(90deg,#75c1c8,#f0c472);width:0%}.fileinput{width:100%;max-width:100%;font-size:12px;color:#bacdde}.fileinput::file-selector-button{border-radius:8px;border:1px solid #54738a;background:#1a364c;color:white;padding:8px;margin-right:8px}.airow{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}audio{width:100%;margin-top:10px;min-height:48px}.footer{color:#819bad;text-align:center;font-size:11px;margin-top:20px}.footer strong{color:#e7c279}.install-hint{background:#162f42;border:1px dashed #56738a;border-radius:11px;padding:11px 12px;margin-top:10px;font-size:12px;color:#cde0ef}@media (min-width:680px){.app{padding-top:25px}.brand h1{font-size:24px}.hero{padding:24px}.panel{padding:22px}.editor{min-height:194px}.ranges{margin-top:4px}}@media (max-width:380px){.app{padding:13px 11px 30px}.brandmark{width:42px;height:42px}.brand h1{font-size:18px}.top-chip{font-size:10px;padding:4px 6px}.panel{padding:13px}.actions{grid-template-columns:1fr 58px 58px}.control{padding:0 5px}.control .small-hide{display:none}.airow{grid-template-columns:1fr}}@media (prefers-reduced-motion:reduce){.audio-bar.active i{animation:none}}
+
+.english-voice-panel{margin-top:14px;padding:15px;background:linear-gradient(135deg,#132e42,#0b2032);border:1px solid #4b7382;border-radius:13px}.english-voice-panel .section-heading{font-size:14px;margin:0 0 4px}.english-voice-panel .hint{line-height:1.55;margin:4px 0 10px}.english-voice-panel .range-row{max-width:430px}.english-voice-panel .range-row output{width:54px}
+.storage-status{margin-top:10px;padding:10px 12px;border:1px solid #355672;border-radius:11px;background:#0a2135;color:#d0e5f4;font-size:12px;line-height:1.55}
+.storage-status.ram{border-color:#9b7044;background:#382c21;color:#ffe5be}
+.storage-status.ok{border-color:#31745f;background:#12362f;color:#bdf5df}
+/* V4.2 - compact quality lab */
+.quality-card{margin:15px 0 2px;background:linear-gradient(135deg,#102d3b,#0a2234);border:1px solid #447386;border-radius:14px;padding:14px}
+.quality-title{display:flex;align-items:center;gap:8px;margin-bottom:6px;color:#e3f7f7;font-weight:850;font-size:14px}
+.quality-card .hint{margin-bottom:8px;line-height:1.55}
+.quality-card .two{margin-top:10px}
+.quality-card .micro{line-height:1.5;display:block;margin-top:7px}
+.quality-card .select{font-size:13px}
+.quality-compare{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.quality-compare .subbtn{min-height:43px;font-size:12px;padding:9px 7px}
+.quality-compare .active{border-color:#f2cb87;background:#443d2f;color:#fff0d4}
+.quality-meter{border-top:1px solid #385568;margin-top:12px;padding-top:11px;color:#bbd3e2;font-size:12px;line-height:1.6}
+@media(max-width:480px){.quality-card{padding:12px}.quality-card .two{grid-template-columns:1fr}.quality-compare{grid-template-columns:1fr 1fr}}
+
+/* V4.5: phone-safe background generation and performance controls */
+.performance-card{margin:15px 0 2px;padding:14px;background:#102330;border:1px solid #426887;border-radius:14px}
+.performance-card p{line-height:1.5}.worker-status{margin-top:10px;padding:10px 11px;border-radius:10px;border:1px solid #395a72;background:#0a1d2e;color:#cfe3f4;font-size:12px}
+.worker-status.good{border-color:#34785f;color:#b8f2dd;background:#0c3028}.worker-status.warn{border-color:#906436;color:#ffdfa6;background:#33281a}
+.perf-readout{font-size:12px;color:#abc5d8;margin-top:9px;min-height:18px;font-variant-numeric:tabular-nums}
+body.synth-working .audio-bar.active i{animation:none;height:7px}
+.actions{grid-template-columns:minmax(0,1fr) auto}
+.ai-startup{background:linear-gradient(125deg,#0d303b,#112c3b);border:1px solid #3d726f;padding:12px 13px;border-radius:13px;margin-bottom:16px}
+.ai-startup .ai-steps{margin:9px 0}
+.ai-startup #ai-progress-text{min-height:20px;overflow-wrap:anywhere}
+.ai-startup .storage-status{font-size:11px;margin-top:9px}
+@media(max-width:380px){.actions{grid-template-columns:minmax(0,1fr) 64px}}
+
+/* V5.37: complete voice-over generation monitor; playback begins after completion. */
+.generation-panel{background:linear-gradient(115deg,#0d2f36,#102538);border:1px solid #398d83;border-radius:14px;margin:13px 0 4px;padding:13px}
+.generation-top{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:12px;color:#aaf0db;letter-spacing:.045em}
+.generation-top span{border:1px solid #367c71;border-radius:18px;padding:3px 8px;color:#b5e5d8;font-size:10px;white-space:nowrap}
+.generation-top span.playing{background:#175243;color:#afffdb;border-color:#50ad91}
+.generation-top span.waiting{background:#3b321e;color:#ffe0a0;border-color:#93733b}
+.generation-progress{font-size:12px;color:#e0ecf4;margin:10px 0 4px;min-height:19px;font-variant-numeric:tabular-nums}
+.generation-sentence{font-size:13px;color:#d6eddc;font-style:italic;overflow-wrap:anywhere;line-height:1.55;min-height:0}
+.generation-panel .micro{display:block;margin-top:8px;line-height:1.55}
+.pronunciation-preview{font-size:12px;line-height:1.5;color:#b9f3e0;flex:1;min-width:190px;overflow-wrap:anywhere}.quality-card #pronunciation-rules{width:100%;resize:vertical}.quality-card #pronunciation-rules:focus{border-color:var(--gold)}
+/* V5.4: compact offline English pronunciation engine status and switches. */
+.auto-language-row{display:flex;align-items:flex-start;gap:11px;padding:11px 12px;border:1px solid #426b70;border-radius:11px;background:#103239;color:#ebf9fa;margin:9px 0}
+.auto-language-row input[type=checkbox]{width:21px;height:21px;margin:1px 0 0;accent-color:#78dfc7;flex:none}
+.auto-language-row span{flex:1;min-width:0;font-size:13px;line-height:1.45}
+.auto-language-row small{display:block;color:#a9cad3;font-size:11px;margin-top:4px}
+.auto-language-secondary{align-items:center;gap:10px;flex-wrap:wrap;padding:0;background:transparent;border:0;margin:8px 0}
+.auto-language-secondary .micro{color:#c5e4e9;white-space:nowrap}
+.auto-language-secondary select{max-width:360px;min-width:0;flex:1;font-size:12px;min-height:42px}
+
+/* V5.4 - natural punctuation and quotation pacing status. */
+.reading-examples{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:10px 0}
+.reading-examples>span{min-width:0;border:1px solid #3a6873;border-radius:10px;background:#0a2933;padding:10px 8px;font-size:11px;color:#e3f1f5}
+.reading-examples b{font-size:11px}.reading-examples small{display:block;color:#9fc4d4;font-size:10px;margin-top:4px}
+@media(max-width:480px){.reading-examples{grid-template-columns:1fr}.reading-examples>span{display:flex;align-items:center;gap:7px}.reading-examples small{margin:0 0 0 auto}}
+
+/* V5.3 - editorial broadcast voice cast */
+.cast-panel{margin-top:17px;padding:15px;border:1px solid #4e6475;border-radius:15px;background:linear-gradient(125deg,#122b42 0,#0d2237 70%,#111f35 100%)}
+.cast-tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}
+.cast-tab{color:#b7cbdd;background:#0b1d2f;border:1px solid #36536b;border-radius:10px;padding:11px;min-height:53px;text-align:left;font-size:14px;font-weight:800;cursor:pointer}
+.cast-tab small{display:block;font-size:10px;color:#95aec4;font-weight:600}
+.cast-tab.selected{border-color:#e5b967;background:#3b342c;color:#ffdfa8;box-shadow:inset 0 0 0 1px #c79f55}
+.cast-tab.selected small{color:#f2d19d}
+.cast-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.cast-voice{min-width:0;min-height:105px;display:flex;flex-direction:column;gap:5px;align-items:flex-start;text-align:left;background:#0c2032;color:#e1eefa;padding:11px;border-radius:11px;border:1px solid #355269;cursor:pointer;transition:background .15s,border-color .15s}
+.cast-voice .cast-type{color:#95c9d1;font-size:9px;font-weight:900;letter-spacing:.11em;text-transform:uppercase}
+.cast-voice strong{font-size:13px;font-weight:800;line-height:1.27}
+.cast-voice small{font-size:11px;color:#9eafc4;line-height:1.32}
+.cast-voice.selected{border-color:#edc477;box-shadow:0 0 0 1px #ceaa67;background:#293248;color:#ffeac0}
+.cast-voice.selected .cast-type{color:#eac385}.cast-voice.selected small{color:#d2dced}
+.cast-selected{display:flex;gap:14px;justify-content:space-between;align-items:center;padding:15px 12px;border:1px solid #4f657d;background:linear-gradient(100deg,#23384c,#172a3e);border-radius:11px;margin-top:11px}
+.cast-selected>div{min-width:0;flex:1}.cast-kicker{display:block;color:#e8bf7d;letter-spacing:.11em;font-size:9px;font-weight:900;margin-bottom:5px}
+.cast-selected strong{display:block;font-size:15px;color:#f5f9ff}.cast-selected p{font-size:11px;line-height:1.42;color:#c2d2df;margin:3px 0 5px}
+.cast-selected button{min-height:48px;white-space:nowrap;padding:8px 10px;font-size:11px}
+.cast-truth{margin-top:12px;padding:10px 11px;border-radius:9px;background:#0e1c2e;border-left:3px solid #c7a36e;font-size:11px;line-height:1.5;color:#a9c0d0}
+.cast-truth b{color:#f2dbb3}
+@media(min-width:640px){.cast-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:380px){.cast-selected{flex-wrap:wrap}.cast-selected button{width:100%}.cast-voice{min-height:111px;padding:9px}}
+
+/* V5.10 - human-prosody newsroom reading plan */
+.prosody-guide{margin-top:12px;padding:10px 12px;background:#112d3c;border-left:3px solid #e2ba77;border-radius:9px;color:#d7e9ef;font-size:12px;line-height:1.6}
+.prosody-guide code{font-size:12px;color:#ffe3ac;background:#17243b;padding:2px 4px;border-radius:4px}
+.prosody-preview{margin-top:11px;padding:11px 12px;background:#091b2b;color:#c6e3ef;border:1px solid #365169;border-radius:11px;font-size:11px;line-height:1.65;white-space:pre-line;overflow-wrap:anywhere}
+.prosody-preview b{color:#ffda93}
+
+/* V5.10: accessible mobile sample studio and pronunciation controls. */
+.sample-studio{margin:12px 0 14px;padding:12px 13px;border:1px solid #3d6d7b;border-radius:13px;background:#0b2736}
+.sample-studio summary{cursor:pointer;font-weight:800;font-size:13px;color:#cbf8ef;line-height:1.5}
+.sample-studio .sample-text{margin-top:6px;min-height:148px;height:180px;font-size:14px;line-height:1.6}
+.sample-studio .sample-actions{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px}
+.sample-studio .sample-actions .pill{min-height:40px}
+.sample-studio p{line-height:1.5}
+@media(max-width:420px){.sample-studio .sample-actions .pill{flex:1 1 29%}.sample-studio{padding:11px}}
+
+/* V5.10: streamlined editor-first workflow with visible voice stage and playback. */
+.hero{padding:13px 17px;margin-bottom:12px}.hero h2{font-size:24px}
+.hero p{font-size:12px;line-height:1.6}.voice-stage .cast-panel{margin:0;padding:0;border:0;background:none}
+.voice-stage{background:linear-gradient(135deg,#102b3f,#0b1f33)}
+.voice-stage .cast-selected{margin-bottom:0}
+.voice-stage .cast-panel>.hint{display:none}
+.voice-stage .cast-browse{border:1px solid #35566b;border-radius:12px;padding:1px 11px;background:#0b2135}
+.voice-stage .cast-browse>summary{padding:11px 2px;color:#f4d498}
+.voice-stage .cast-grid{padding:0 0 12px}
+.studio-advanced{margin:12px 0 4px;background:#091b2c;border:1px solid #2c5366;border-radius:13px;padding:3px 13px}
+.studio-advanced>summary{padding:13px 3px;font-size:14px;color:#ffdb97}
+.studio-advanced>section{margin:10px 0}
+#ai-panel>.panel-title{margin-bottom:6px}
+#ai-panel .ai-startup{margin-top:8px}
+#ai-audio:not(.hidden){margin-top:14px;padding:15px;border:1px solid #3a7c82;border-radius:13px;background:#0c2a39}
+#ai-audio .compact{margin-top:12px}
+@media(max-width:420px){.voice-stage .cast-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+
+/* V5.36 - optimized streaming, retaining V5.34 pause controls within existing Advanced options. */
+.pause-shortcut{display:flex;align-items:center;gap:10px;margin:10px 0 6px;padding:10px;border:1px solid #385e70;border-radius:11px;background:#0b2a3d}
+.pause-shortcut .pill{min-height:43px;white-space:nowrap;flex-shrink:0;font-weight:800;border-color:#c09961;color:#fbe1a9}
+.pause-shortcut span{font-size:11px;color:#a8c9d2;line-height:1.5}
+@media(max-width:440px){.pause-shortcut{flex-direction:column;align-items:stretch}.pause-shortcut span{text-align:center}}
+.pause-studio{margin:13px 0;background:#0b2233;border:1px solid #507384;border-radius:13px;padding:11px 13px}
+.pause-studio>summary{cursor:pointer;font-weight:900;font-size:14px;color:#f8db9d;min-height:28px}
+.pause-studio>p.micro{line-height:1.6;margin:10px 1px}
+.pause-actions{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.pause-actions .pill{font-size:12px;min-height:43px;flex:1 1 195px}
+.pause-state{border:1px solid #385e70;border-radius:8px;padding:8px 10px;color:#b9e9e7;background:#0a3040;font-size:11px;line-height:1.5}
+.pause-group-title{font-size:10px;letter-spacing:.13em;color:#eec987;margin:16px 0 8px}
+.pause-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.pause-field{border:1px solid #294d62;background:#091e30;border-radius:9px;padding:9px;display:flex;flex-direction:column;justify-content:space-between;gap:6px;min-width:0;color:#d0e6ee;font-size:11px;line-height:1.4}
+.pause-field>div{display:flex;gap:6px;align-items:center}
+.pause-field input{width:100%;min-width:0;height:36px;border:1px solid #426980;background:#0e2a3f;color:#fff0cb;border-radius:6px;padding:5px 8px;font-family:inherit;font-size:13px;font-weight:700;font-variant-numeric:tabular-nums}
+.pause-field small{color:#a7c7d0}
+.pause-flags{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+.pause-flags label{display:flex;gap:7px;align-items:flex-start;line-height:1.45;background:#0b273a;border:1px solid #315369;padding:10px;border-radius:8px;font-size:11px;color:#d1e5ed}
+.pause-flags input{accent-color:#ddb36d;width:17px;height:17px;flex:0 0 auto}
+.pause-flag-note{color:#f2c787;font-size:10px}
+@media(max-width:420px){.pause-grid,.pause-flags{grid-template-columns:1fr}.pause-studio{padding:10px}.pause-actions .pill{flex-basis:100%}}
+@media(max-width:480px){.top-chip{font-size:0}.top-chip:after{content:'V5.46.0 · VOICE-OVER';font-size:10px}}
+
+/* V5.36.7: comprehensive, responsive, keyboard-accessible control surface. */
+.tune-nav{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0 12px}
+.tune-nav .pill{background:#14394d;border-color:#47708c;color:#e0f5ff}
+.tune-status{font-size:12px;color:#bde7df;border-left:3px solid #69cbb8;padding:9px 12px;background:#102d38;border-radius:8px;margin:10px 0}
+.tune-section{background:#091e30;border:1px solid #2b4f65;border-radius:12px;margin:10px 0;padding:0 12px}
+.tune-section>summary{cursor:pointer;padding:13px 3px;font-weight:800;color:#f9d48c;font-size:13px;list-style-position:inside}
+.tune-section[open]>summary{border-bottom:1px solid #274657}
+.tune-section>.micro{margin:10px 0}
+.tune-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:2px 0 13px}
+.tune-field{padding:10px;background:#0c263a;border:1px solid #26465d;border-radius:10px;min-width:0;display:block}
+.tune-field>span{display:block;color:#f3f8fe;font-size:12px;font-weight:700;line-height:1.4;margin-bottom:6px}
+.tune-value{display:flex;align-items:center;gap:8px}
+.tune-value input{color:#f3f8fe;background:#081929;border:1px solid #496781;border-radius:8px;padding:8px 10px;width:100%;min-width:0;min-height:40px;font-size:15px;font-variant-numeric:tabular-nums}
+.tune-value small{flex:none;min-width:30px;color:#e9c67e;text-align:right}
+.tune-field em{display:block;font-style:normal;font-size:11px;color:#a1c0d2;line-height:1.4;margin-top:6px}
+.tune-switch{display:flex;gap:10px;align-items:flex-start;background:#0b2d3b;border:1px solid #2b6070;border-radius:10px;padding:12px;grid-column:1/-1;cursor:pointer}
+.tune-switch>input{margin:4px 0 0;accent-color:#f0c472;width:18px;height:18px;flex:none}
+.tune-switch b{display:block;color:#ecf9ff;font-size:12px;line-height:1.4}
+.tune-switch small{display:block;color:#a7c4d5;font-size:11px;margin-top:4px}
+.tune-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:15px}
+.tune-import{display:inline-flex;align-items:center;justify-content:center;cursor:pointer;position:relative}
+.tune-import input{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden}
+.tune-import:focus-within{outline:2px solid #f0c472;outline-offset:3px}
+@media(max-width:520px){.tune-grid{grid-template-columns:1fr}.tune-actions>*{flex:1 1 100%}.tune-nav .pill{flex:1 1 45%}}
+
+/* V5.36.7: native identity, pitch/tempo variant, and reading style are three separate axes. */
+.reading-style-panel{margin-top:17px;border-top:1px solid #35566b;padding:15px 2px 0}
+.reading-style-panel>.quality-title{color:#ffe1ab;margin-bottom:7px}
+.reading-style-panel>.hint{line-height:1.55;margin:0 0 13px}
+.style-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.style-choice{min-width:0;text-align:left;display:flex;flex-direction:column;gap:5px;min-height:83px;padding:11px;
+ border-radius:11px;border:1px solid #3c596a;background:#102237;color:#d4e3f3;cursor:pointer}
+.style-choice .cast-type{font-size:9px;font-weight:900;letter-spacing:.08em;color:#8dcbd2}
+.style-choice strong{font-size:12px;line-height:1.24}
+.style-choice small{font-size:10px;line-height:3.3;color:#a9bacc}
+.style-choice.selected{border-color:#efc778;background:#343348;color:#ffe6ad;box-shadow:inset 0 0 0 1px #c6a367}
+.style-selected{background:#102336;border-radius:11px;border:1px solid #365269;margin-top:11px;padding:12px}
+.style-selected strong{font-size:13px;color:#f7e2b4}
+.style-selected p{margin:4px 0 7px;font-size:11px;color:#ccdcea;line-height:1.42}
+.voice-stage .reading-style-panel{margin-top:16px}
+@media(min-width:640px){.style-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:380px){.style-choice{padding:9px;min-height:91px}}
+
+/* 5 x 5 pitch matrix with per-row fixed tempo and mastered output gain. */
+.profile-variants{border:1px solid #395f73;background:linear-gradient(155deg,#112e42,#0a2235);border-radius:13px;padding:13px 12px;margin:16px 0 12px}
+.profile-variants .quality-title{font-size:13px;margin-bottom:7px}
+.profile-variants .hint{font-size:11px;line-height:1.58;margin:6px 0 11px;color:#bbd0dc}
+.variant-grid{display:grid;grid-template-columns:68px repeat(5,minmax(0,1fr));gap:6px;align-items:stretch}
+.variant-axis-corner{align-self:center;color:#97b5c8;font-size:9px;font-weight:750;line-height:1.35;text-align:center;letter-spacing:.035em}
+.variant-axis-column{display:flex;align-items:center;justify-content:center;text-align:center;min-width:0;padding:5px 1px;color:#f2cf92;font-size:10px;font-weight:850;line-height:1.15;overflow-wrap:anywhere}
+.variant-axis-row{display:flex;flex-direction:column;gap:4px;align-items:center;justify-content:center;color:#dcecf8;font-size:12px;font-weight:850;font-variant-numeric:tabular-nums;border:1px solid #35546b;background:#122b43;border-radius:9px}.variant-axis-row strong{font-size:12px;white-space:nowrap}.variant-axis-row small{color:#e9c888;font-size:10px;white-space:nowrap}
+.variant-choice{min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;text-align:center;background:#0a1c2e;color:#e5eff8;border:1px solid #34556c;border-radius:9px;min-height:58px;padding:5px 2px;cursor:pointer;transition:background .12s,border-color .12s}
+.variant-choice:hover,.variant-choice:focus-visible{border-color:#e3bd81;outline-offset:2px}
+.variant-choice.selected{border-color:#e5bd6c;box-shadow:inset 0 0 0 1px #e5bd6c;background:#3a342b;color:#fff0cc}
+.variant-choice strong{font-size:14px;line-height:3.2;font-variant-numeric:tabular-nums}
+.variant-choice small{font-size:10px;color:#b9cddc;line-height:3.2;font-variant-numeric:tabular-nums}
+.variant-choice.selected small{color:#ffe3a8}
+.variant-summary{padding:9px 11px;margin:11px 0 0;background:#0c2d41;border-left:3px solid #e9bd70;border-radius:6px;line-height:1.5;color:#cbe1e8}
+@media(max-width:480px){.profile-variants{padding:10px 7px}.variant-grid{grid-template-columns:55px repeat(5,minmax(0,1fr));gap:4px}.variant-axis-corner{font-size:8px}.variant-axis-column{font-size:9px}.variant-axis-row{font-size:10px}.variant-choice{min-height:53px;padding:4px 1px;border-radius:7px}.variant-choice strong{font-size:12px}.variant-choice small{font-size:9px}.variant-axis-row small{font-size:9px}}
+@media(max-width:340px){.variant-grid{grid-template-columns:51px repeat(5,minmax(0,1fr));gap:3px}.variant-axis-column{font-size:8px}.variant-choice small{font-size:8px}}
+
+/* Dialect > six vocal types > pitch/tempo/gain > reading style > On Air. */
+.voice-stage .cast-panel>.voice-source-disclosure{display:block;margin:7px 0 17px;line-height:1.6;color:#bdd5df}
+.dialect-panel,.voice-types{padding:12px 0 15px;border-top:1px solid #38566a}
+.dialect-panel{border-top:0;padding-top:2px}
+.dialect-panel .quality-title,.voice-types .quality-title{font-size:13px;color:#ffe2ad;margin-bottom:7px}
+.dialect-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-top:10px}
+.dialect-tab{color:#d2e3ed;background:#0b1c30;border:1px solid #385773;border-radius:11px;padding:12px;min-height:63px;text-align:left;font-size:15px;font-weight:850;cursor:pointer}
+.dialect-tab small{display:block;color:#a7c3d1;font-size:11px;font-weight:550;margin-top:4px}
+.dialect-tab.selected{color:#ffdfa7;border-color:#e7c078;background:#38352d;box-shadow:inset 0 0 0 1px #d1a865}
+.dialect-tab.selected small{color:#f3d5a1}
+.voice-types>.hint{margin:7px 0 10px;line-height:1.55}
+.voice-type-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.voice-type-choice{min-width:0;min-height:112px;display:flex;flex-direction:column;align-items:flex-start;gap:5px;text-align:left;background:#0b2033;color:#e1edf7;padding:12px;border-radius:11px;border:1px solid #36566b;cursor:pointer}
+.voice-type-choice.selected{border-color:#eec67a;background:#303548;box-shadow:inset 0 0 0 1px #cda764;color:#fff2d3}
+.voice-type-choice .type-category{font-size:10px;letter-spacing:.095em;font-weight:900;color:#89d2da;text-transform:uppercase}
+.voice-type-choice.selected .type-category{color:#f2d3a0}
+.voice-type-choice strong{font-size:14px;line-height:3.3}
+.voice-type-choice small{font-size:11px;color:#b7cbd7;line-height:1.4}
+.voice-type-choice .voice-source{color:#e8c98d;font-size:10px;margin-top:auto;line-height:1.35}
+.voice-source-details{border:1px solid #375669;background:#0b2031;border-radius:9px;margin-top:12px;padding:3px 10px}
+.voice-source-details summary{cursor:pointer;color:#bcd8e8;font-size:11px;font-weight:800;padding:9px 0}
+.voice-source-details p{font-size:11px;line-height:1.65;color:#b3c9d5;margin:2px 0 10px}
+.voice-stage .reading-style-panel{margin:15px 0 0}
+.voice-stage .cast-selected{margin-top:16px;border-color:#bc975b;background:linear-gradient(110deg,#233b48,#1b2d3b)}
+@media(min-width:640px){.voice-type-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:420px){.voice-type-choice{min-height:124px;padding:10px}.dialect-tab{font-size:13px;padding:10px;min-height:60px}.dialect-tab small{font-size:10px}}
+@media(max-width:340px){.voice-type-grid{grid-template-columns:1fr}.dialect-tabs{grid-template-columns:1fr}}
+
+/* Static, numbered information architecture. */
+.app{width:min(1420px,100%);padding:24px 28px 50px}.brand{padding-bottom:22px}.top-chip{font-size:10px}
+.studio-intro{border-top:1px solid var(--line);padding:22px 0 26px;display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px}.studio-intro .eyebrow{width:100%;font-size:10px}.studio-intro p{margin:0;font-size:clamp(18px,2vw,25px);letter-spacing:-.02em}.studio-shortcuts{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap}.studio-shortcuts a{text-decoration:none;display:inline-flex;align-items:center}
+.studio-layout{display:grid;grid-template-columns:245px minmax(0,1fr);gap:28px;align-items:start}.studio-content{min-width:0}.studio-index{position:sticky;top:20px;max-height:calc(100dvh - 40px);overflow-y:auto;scrollbar-width:thin}.index-shell{border:1px solid var(--line);border-radius:14px;background:#091a2b}.index-toggle{padding:16px;cursor:pointer;font-size:13px;font-weight:800;color:var(--gold)}.index-body{padding:0 13px 12px}.index-caption{font-size:9px;letter-spacing:.15em;color:var(--muted);margin:0 4px 12px}.index-category{border-top:1px solid #243b50;padding:10px 0}.index-major,.index-link{display:block;text-decoration:none;border-radius:7px;color:#cbdce9;line-height:1.5}.index-major{font-size:12px;font-weight:750;padding:7px}.index-topics>summary{font-size:10px;padding:2px 7px;cursor:pointer;color:#8faabd}.index-link{font-size:11px;padding:7px 8px}.index-link[data-depth="3"]{padding-left:17px}.index-link[data-depth="4"]{padding-left:25px}.index-major:hover,.index-link:hover,.studio-index [aria-current="location"]{background:#20394b;color:#ffe0a1}.index-body>.micro{padding:8px 5px 0;font-size:10px}
+.studio-category{padding:24px;margin-bottom:24px;overflow:hidden}.studio-category>h2{padding-bottom:18px;border-bottom:1px solid #36516a;margin-bottom:22px}.section-heading{display:flex;gap:10px;align-items:baseline;font-size:15px;line-height:1.45;letter-spacing:0;margin:0 0 12px;font-weight:750;color:#eaf2f8}.studio-category>h2{font-size:23px;letter-spacing:-.02em}.section-number{color:var(--gold);font-variant-numeric:tabular-nums;white-space:nowrap;font-size:.78em;font-weight:800;letter-spacing:.02em}.subsection{margin:22px 0 0;padding:18px 0 0;border-top:1px solid #294359}.studio-category>.subsection:first-of-type{border-top:0;padding-top:0}.subsection h4,.tune-section h4{font-size:14px}.subsection h5,.tune-section h5{font-size:13px}.tune-section{margin-top:16px;background:#0a1c2c;border:1px solid #29485f;border-radius:12px;padding:4px 14px 14px}.tune-section:not([open]){padding-bottom:4px}.tune-section>summary{display:list-item;padding:12px 2px;margin:0;cursor:pointer;font-size:14px}.tune-section>summary .section-number{margin-right:8px}.tune-section .subsection{padding-top:15px;margin-top:15px}.tune-section>.subsection:first-of-type{border-top:0}.script-editor .panel-title{align-items:baseline;flex-wrap:wrap}.script-editor .panel-title h3{margin-bottom:0}.sample-studio>summary{display:list-item}.sample-studio>summary .section-number{margin-right:8px}
+.voice-stage.cast-panel{margin-top:0;background:linear-gradient(140deg,#102b3f,#0b1f33)}.voice-stage>.hint.voice-source-disclosure{display:block}.voice-stage .dialect-panel,.voice-stage .voice-types,.voice-stage .profile-variants,.voice-stage .reading-style-panel{margin-top:24px;padding-top:20px;border-top:1px solid #355166}.voice-stage .profile-variants,.voice-stage .reading-style-panel{background:none;padding:20px 0 0;border-radius:0;border-right:0;border-left:0;border-bottom:0}.voice-stage .cast-selected{margin-top:22px}.cast-selected .section-heading{font-size:12px;margin-bottom:8px}.cast-selected .section-number{font-size:12px}.cast-selected .section-name{font-size:11px;letter-spacing:.06em}.native-voice-grid{min-width:0}.tune-grid,.pause-grid{gap:12px}.tune-field{min-width:0}.tune-field em{line-height:1.55}.tune-field,.tune-switch{overflow-wrap:anywhere}.tune-grid>.pause-field{height:100%}.quality-title{flex-wrap:wrap}.section-heading .micro{font-weight:400}.generation-top .section-heading{font-size:12px;margin:0}.generation-top .section-heading span{border:0;padding:0}.generation-top .section-number{color:var(--gold)}.ai-startup .section-heading{margin:0;font-size:15px}#ai-audio:not(.hidden){padding:0;border:0;background:none}.studio-category#ai-panel>.section-heading{margin-bottom:20px}
+[data-section-number],h2[id],h3[id],h4[id]{scroll-margin-top:24px}.studio-index a:focus-visible,.studio-shortcuts a:focus-visible,summary:focus-visible{outline:2px solid var(--gold);outline-offset:3px}.skip-link{position:fixed;top:-100px;left:12px;background:var(--gold);color:#081426;z-index:100;padding:10px}.skip-link:focus{top:12px}
+@media(min-width:1021px){.index-shell>summary{pointer-events:none;list-style:none}.studio-category .editor{min-height:185px}}
+@media(max-width:1020px){.app{padding:18px 18px 40px}.studio-layout{display:block}.studio-index{position:relative;top:0;max-height:none;margin-bottom:20px}.index-shell[open] .index-body{max-height:55dvh;overflow:auto}.studio-shortcuts{margin-left:0}.studio-category{padding:20px}.studio-intro p{width:100%}}
+@media(max-width:560px){.app{padding:14px 12px 36px}.brand{gap:10px;flex-wrap:wrap}.brand h1{font-size:20px}.top-chip{margin-left:0;width:100%;text-align:center}.studio-category{padding:16px;margin-bottom:18px}.studio-category>h2{font-size:21px}.studio-shortcuts{width:100%}.studio-shortcuts a{font-size:11px;flex:1;justify-content:center}.studio-intro{padding:17px 0 20px}.tune-grid,.pause-grid,.two{grid-template-columns:1fr}.section-heading{font-size:14px}.tune-section{padding-left:11px;padding-right:11px}.index-link{padding-top:10px;padding-bottom:10px}.cast-selected{flex-wrap:wrap}.cast-selected button{width:100%}.generation-top{flex-wrap:wrap}.actions{grid-template-columns:minmax(0,1fr) auto}.mainbtn{font-size:14px}.cast-selected .section-heading{flex-wrap:wrap;gap:6px}.auto-language-secondary .micro{white-space:normal}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a href="#script-editor" class="skip-link">Skip to Script</a>
+<main class="app">
+  <header class="brand">
+    <div class="brandmark" aria-hidden="true">G<span style="color:#69d7dd">T</span>V</div>
+    <div><h1>GLOBAL TV</h1><small>ENGLISH + VIETNAMESE VOICE STUDIO</small></div>
+    <div class="top-chip">V5.46.0 · OPEN-WEIGHT VOICE-OVER</div>
+  </header>
+<div class="studio-intro"><div class="eyebrow">SPEECH, ORGANIZED</div>
+<p>Prepare your script. Shape the voice. Make the recording.</p>
+<div class="studio-shortcuts"><a href="#section-timing" id="open-pause-controls" class="pill">2.0 Timing &amp; Pauses</a>
+<a href="#section-audio" data-control-target="section-audio" class="pill">4.0 Generate &amp; Export</a>
+</div>
+</div>
+<div class="studio-layout"><nav aria-label="Studio section index" class="studio-index"><details id="studio-index" class="index-shell"><summary class="index-toggle">Studio Index · 1.0–5.0</summary>
+<div class="index-body"><p class="index-caption">GO TO A SECTION</p>
+<div class="index-category"><a href="#section-voice" class="index-major" data-control-target="section-voice">1.0  Voice &amp; Reading Style</a>
+<details class="index-topics"><summary>Topics</summary>
+<a href="#english-voice-heading" class="index-link" data-control-target="english-voice-heading" data-depth="2">1.0.1  English Kokoro Voice</a>
+<a href="#dialect-title" class="index-link" data-control-target="dialect-title" data-depth="2">1.1  Vietnamese Dialect</a>
+<a href="#voice-type-title" class="index-link" data-control-target="voice-type-title" data-depth="2">1.2  Voice Type</a>
+<a href="#native-source-details" class="index-link" data-control-target="native-source-details" data-depth="3">1.2.0  Trained Speaker Sources</a>
+<a href="#control-voice-variants" class="index-link" data-control-target="control-voice-variants" data-depth="2">1.3  Pitch × Tempo + Gain Matrix</a>
+<a href="#control-voice-tuning" class="index-link" data-control-target="control-voice-tuning" data-depth="3">1.3.0  Gain, Pitch &amp; Tone</a>
+<a href="#tempo-gain-controls" class="index-link" data-control-target="tempo-gain-controls" data-depth="4">1.3.0.0  Tempo-Linked Volume</a>
+<a href="#tone-controls" class="index-link" data-control-target="tone-controls" data-depth="4">1.3.0.1  Pitch &amp; Voice Character</a>
+<a href="#control-reading-style" class="index-link" data-control-target="control-reading-style" data-depth="2">1.4  Reading Style</a>
+<a href="#style-library" class="index-link" data-control-target="style-library" data-depth="3">1.4.0  Delivery Style Library</a>
+<a href="#control-prosody" class="index-link" data-control-target="control-prosody" data-depth="3">1.4.1  Expression &amp; Emphasis</a>
+<a href="#control-human" class="index-link" data-control-target="control-human" data-depth="3">1.4.2  Natural Speech, Fillers &amp; Repeats</a>
+<a href="#human-mode-options" class="index-link" data-control-target="human-mode-options" data-depth="4">1.4.2.0  Conversation Mode</a>
+<a href="#control-fillers" class="index-link" data-control-target="control-fillers" data-depth="4">1.4.2.1  Filler Speech</a>
+<a href="#control-repeats" class="index-link" data-control-target="control-repeats" data-depth="4">1.4.2.2  Repeated Words &amp; Corrections</a>
+<a href="#cast-selected-profile" class="index-link" data-control-target="cast-selected-profile" data-depth="2">1.5  ON AIR · SELECTED PROFILE</a>
+</details>
+</div>
+<div class="index-category"><a href="#section-timing" class="index-major" data-control-target="section-timing">2.0  Speech Timing &amp; Pauses</a>
+<details class="index-topics"><summary>Topics</summary>
+<a href="#control-endings" class="index-link" data-control-target="control-endings" data-depth="2">2.1  Commas, Endings &amp; Release</a>
+<a href="#release-controls" class="index-link" data-control-target="release-controls" data-depth="3">2.1.0  Speech-End Release</a>
+<a href="#comma-controls" class="index-link" data-control-target="comma-controls" data-depth="3">2.1.1  Comma Protection &amp; Ending Words</a>
+<a href="#period-controls" class="index-link" data-control-target="period-controls" data-depth="3">2.1.2  Period Ending Words</a>
+<a href="#pause-studio" class="index-link" data-control-target="pause-studio" data-depth="2">2.2  Rhythm &amp; Pause Controls</a>
+<a href="#pause-presets" class="index-link" data-control-target="pause-presets" data-depth="3">2.2.0  Pause Presets &amp; Pacing</a>
+<a href="#pause-group-1" class="index-link" data-control-target="pause-group-1" data-depth="3">2.2.1  Names, Languages &amp; Letters</a>
+<a href="#pause-group-2" class="index-link" data-control-target="pause-group-2" data-depth="3">2.2.2  Punctuation</a>
+<a href="#pause-group-3" class="index-link" data-control-target="pause-group-3" data-depth="3">2.2.3  Paragraphs &amp; Progression</a>
+<a href="#pause-flow" class="index-link" data-control-target="pause-flow" data-depth="3">2.2.4  Natural Flow &amp; Joining</a>
+</details>
+</div>
+<div class="index-category"><a href="#section-script" class="index-major" data-control-target="section-script">3.0  Script &amp; Pronunciation</a>
+<details class="index-topics"><summary>Topics</summary>
+<a href="#script-editor" class="index-link" data-control-target="script-editor" data-depth="2">3.1  Your Script</a>
+<a href="#sample-studio" class="index-link" data-control-target="sample-studio" data-depth="2">3.2  Samples &amp; Test Text</a>
+<a href="#control-pronunciation" class="index-link" data-control-target="control-pronunciation" data-depth="2">3.3  Pronunciation &amp; Language</a>
+<a href="#language-options" class="index-link" data-control-target="language-options" data-depth="3">3.3.0  English &amp; Acronyms</a>
+<a href="#pronunciation-dictionary" class="index-link" data-control-target="pronunciation-dictionary" data-depth="3">3.3.1  Custom Pronunciation</a>
+<a href="#language-clarity" class="index-link" data-control-target="language-clarity" data-depth="3">3.3.2  Enunciation &amp; Proper Names</a>
+</details>
+</div>
+<div class="index-category"><a href="#section-audio" class="index-major" data-control-target="section-audio">4.0  Generate, Listen &amp; Export</a>
+<details class="index-topics"><summary>Topics</summary>
+<a href="#generate-recording" class="index-link" data-control-target="generate-recording" data-depth="2">4.1  Generate Complete Recording</a>
+<a href="#generation-monitor" class="index-link" data-control-target="generation-monitor" data-depth="3">4.1.0  Generation Monitor</a>
+<a href="#control-quality" class="index-link" data-control-target="control-quality" data-depth="2">4.2  Audio Enhancement &amp; Output</a>
+<a href="#recording-settings" class="index-link" data-control-target="recording-settings" data-depth="2">4.3  Recording &amp; WAV Settings</a>
+<a href="#finished-recording" class="index-link" data-control-target="finished-recording" data-depth="2">4.4  Your Recording</a>
+</details>
+</div>
+<div class="index-category"><a href="#ai-panel" class="index-major" data-control-target="ai-panel">5.0  Setup &amp; App Settings</a>
+<details class="index-topics"><summary>Topics</summary>
+<a href="#section-5-1" class="index-link" data-control-target="section-5-1" data-depth="2">5.1  AI Model &amp; Storage</a>
+<a href="#control-performance" class="index-link" data-control-target="control-performance" data-depth="2">5.2  Device Performance</a>
+<a href="#control-engine" class="index-link" data-control-target="control-engine" data-depth="2">5.3  Synthesis, Chunking &amp; Cache</a>
+<a href="#studio-tuning-panel" class="index-link" data-control-target="studio-tuning-panel" data-depth="2">5.4  Settings Profiles &amp; Defaults</a>
+</details>
+</div>
+<p class="micro">Settings save automatically. Generate again to apply voice and timing edits.</p>
+</div>
+</details>
+</nav>
+<div id="studio-content" class="studio-content"><p class="helper"><b>Choose a language-specific neural voice</b><br>English uses Kokoro-82M, an Apache-2.0 open-weight model that runs locally in your browser. Vietnamese keeps the existing native Vietnamese model. The English model downloads on first use through this app's Cloudflare endpoint.</p><section class="panel studio-category voice-stage cast-panel" aria-labelledby="cast-title" id="section-voice" data-section-number="1.0" data-section-title="Voice &amp; Reading Style">
+      <h2 class="section-heading" id="cast-title"><span class="section-number">1.0</span> <span class="section-name">Voice &amp; Reading Style</span>
+</h2>
+      <div class="field" id="voice-language-field"><label class="label" for="voice-language">Voice language</label><select class="select" id="voice-language" aria-label="Voice language"><option value="en" selected>English · Kokoro open-weight voice</option><option value="vi">Vietnamese · existing native voice</option></select></div>
+      <section class="english-voice-panel" id="english-voice-panel" aria-labelledby="english-voice-heading">
+        <h3 class="section-heading" id="english-voice-heading"><span class="section-number">1.0.1</span> <span class="section-name">English Voice</span></h3>
+        <p class="hint">Kokoro runs text-to-speech on this device. The first use downloads about 92 MB of model weights and a small voice pack.</p>
+        <div class="field"><label class="label" for="english-voice">English speaker</label><select class="select" id="english-voice">
+          <optgroup label="American English"><option value="af_heart" selected>Heart · female, American</option><option value="af_bella">Bella · female, American</option><option value="af_nicole">Nicole · female, American</option><option value="am_michael">Michael · male, American</option><option value="am_fenrir">Fenrir · male, American</option></optgroup>
+          <optgroup label="British English"><option value="bf_emma">Emma · female, British</option><option value="bm_fable">Fable · male, British</option></optgroup>
+        </select></div>
+        <div class="field"><label class="label" for="english-speed">Speaking speed</label><div class="range-row"><input id="english-speed" type="range" min="0.8" max="1.2" step="0.05" value="1" aria-label="English speaking speed"><output id="english-speed-value">1.00×</output></div></div>
+        <div class="compact" style="margin-top:12px"><button type="button" class="subbtn" id="english-preview">▶ Preview English Voice</button><span class="micro" id="english-voice-status" role="status" aria-live="polite">Ready to load Kokoro when you generate.</span></div>
+      </section>
+      <p class="hint voice-source-disclosure">Select the dialect first, then one of six voice types. Types are acoustic variants of five trained neural speakers—not six extra people. Pitch, tempo/gain and reading style remain independent.</p>
+      <input type="hidden" id="ai-speaker" value="1">
+      <input type="hidden" id="ai-cast" value="sf">
+      <section class="dialect-panel" aria-labelledby="dialect-title" id="control-dialect" data-section-number="1.1" data-section-title="Vietnamese Dialect">
+        <h3 class="section-heading" id="dialect-title"><span class="section-number">1.1</span> <span class="section-name">Vietnamese Dialect</span>
+</h3>
+        <div class="dialect-tabs" role="group" aria-label="Vietnamese dialect">
+          <button type="button" id="dialect-southern" class="dialect-tab selected" aria-pressed="true">Southern <small>Miền Nam · 2 native speakers</small></button>
+          <button type="button" id="dialect-northern" class="dialect-tab" aria-pressed="false">Northern <small>Miền Bắc · 3 native speakers</small></button>
+        </div>
+      </section>
+      <section class="voice-types" aria-labelledby="voice-type-title" id="control-voice-types" data-section-number="1.2" data-section-title="Voice Type">
+        <h3 class="section-heading" id="voice-type-title"><span class="section-number">1.2</span> <span class="section-name">Voice Type</span>
+</h3>
+        <p class="hint">Pick vocal register and tone color. The underlying trained speaker is shown on each card; multiple types may use the same speaker with different acoustic shaping.</p>
+        <div class="voice-type-grid" id="voice-type-grid" role="group" aria-label="Choose one of six voice types"></div>
+        <details class="voice-source-details" id="native-source-details" data-section-number="1.2.0" data-section-title="Trained Speaker Sources">
+          <summary class="section-heading"><span class="section-number">1.2.0</span> <span class="section-name">Trained Speaker Sources</span>
+</summary>
+          <p>Southern: Lan (SF, neural ID 1) for female types and Nam (SM, ID 3) for male types. Northern: Vy (NF, ID 0) for female types, Minh (NM1, ID 2) for Baritone and Tenor, and Bảo (NM2, ID 4) for Bass. The six types change pitch register and tonal shaping, not the training actor's identity. These are derived timbres, not 12 newly trained people.</p>
+        </details>
+      </section>
+      <section class="profile-variants" id="control-voice-variants" aria-labelledby="voice-variant-title" data-section-number="1.3" data-section-title="Pitch × Tempo + Gain Matrix">
+        <h3 class="section-heading" id="voice-variant-title"><span class="section-number">1.3</span> <span class="section-name">Pitch × Tempo + Gain Matrix</span>
+</h3>
+        <p class="hint">Pitch columns are relative to the selected voice type. Tempo rows stay at 260–270 estimated WPM, with linked gain at 72–100% by default. Reading style does not override the row speed.</p>
+        <div class="variant-grid" id="variant-grid" role="group" aria-label="Pitch, tempo and output gain voice profiles"></div>
+        <p class="variant-summary micro" id="variant-summary" aria-live="polite">Southern · Mezzo · Medium pitch · 1.40× tempo · 86% volume.</p>
+      <details class="tune-section" id="control-voice-tuning" data-section-number="1.3.0" data-section-title="Gain, Pitch &amp; Tone"><summary class="section-heading"><span class="section-number">1.3.0</span> <span class="section-name">Gain, Pitch &amp; Tone</span>
+</summary><p class="micro">The speech-rate target is set by the 5 × 5 grid (260–270 estimated WPM). Volume rises automatically with tempo, independently of pitch or reading style. These controls adjust the gain relationship, pitch and tone. Generate again to hear changes.</p><section id="tempo-gain-controls" class="subsection" data-section-number="1.3.0.0" data-section-title="Tempo-Linked Volume" aria-labelledby="tempo-gain-controls-heading"><h5 class="section-heading" id="tempo-gain-controls-heading"><span class="section-number">1.3.0.0</span> <span class="section-name">Tempo-Linked Volume</span>
+</h5>
+<div class="tune-grid"><label class="tune-switch"><input id="tune-tempoGainEnabled" data-tuning-key="tempoGainEnabled" type="checkbox" checked><span><b>Link output volume to tempo</b><small>On: slower readings are softer and faster readings stronger. Off: all five rows use 100% of the selected Output Level.</small></span></label>
+<label class="tune-field" for="tune-tempoGainMinPercent"><span>Slowest voice (260 WPM) gain</span><div class="tune-value"><input id="tune-tempoGainMinPercent" data-tuning-key="tempoGainMinPercent" type="number" inputmode="decimal" min="60" max="100" step="1" value="72"><small>%</small></div><em>270 WPM remains at 100%. Intermediate tempos use four equal gain steps; default 72 / 79 / 86 / 93 / 100%. Applied after mastering, with a safe peak ceiling. Does not replace the separate Output Level menu.</em></label>
+</div>
+</section>
+<section id="tone-controls" class="subsection" data-section-number="1.3.0.1" data-section-title="Pitch &amp; Voice Character" aria-labelledby="tone-controls-heading"><h5 class="section-heading" id="tone-controls-heading"><span class="section-number">1.3.0.1</span> <span class="section-name">Pitch &amp; Voice Character</span>
+</h5>
+<div class="tune-grid"><label class="tune-field" for="tune-pitchOffset"><span>Voice pitch adjustment</span><div class="tune-value"><input id="tune-pitchOffset" data-tuning-key="pitchOffset" type="number" inputmode="decimal" min="-0.5" max="0.5" step="0.05" value="0"><small>st</small></div><em>Small semitone offset; preserves the Vietnamese lexical tone contours.</em></label>
+<label class="tune-field" for="tune-bodyPercent"><span>Warmth / body scale</span><div class="tune-value"><input id="tune-bodyPercent" data-tuning-key="bodyPercent" type="number" inputmode="decimal" min="50" max="150" step="5" value="100"><small>%</small></div><em>Multiplier on the selected voice-cast body EQ.</em></label>
+<label class="tune-field" for="tune-presencePercent"><span>Presence / articulation scale</span><div class="tune-value"><input id="tune-presencePercent" data-tuning-key="presencePercent" type="number" inputmode="decimal" min="50" max="150" step="5" value="100"><small>%</small></div><em>Multiplier on the selected voice-cast presence EQ.</em></label>
+<label class="tune-field" for="tune-dynamicsPercent"><span>Dynamic compression scale</span><div class="tune-value"><input id="tune-dynamicsPercent" data-tuning-key="dynamicsPercent" type="number" inputmode="decimal" min="0" max="180" step="5" value="100"><small>%</small></div><em>Multiplier on the selected voice-cast dynamics.</em></label>
+</div>
+<div>
+          <label class="label" for="ai-variation">Voice Generation</label>
+          <select class="select" id="ai-variation">
+            <option value="0.25">Very Smooth · least variation</option>
+            <option value="0.38" selected>Smooth &amp; Clear · recommended</option>
+            <option value="0.50">Natural · more texture</option>
+            <option value="original">Original V4.1 generation</option>
+          </select>
+          <span class="micro">Requires Generate again. Changes the neural voice texture, not its speaker or accent.</span>
+        </div>
+</section>
+</details>
+</section>
+      <section class="reading-style-panel" id="control-reading-style" aria-labelledby="reading-style-title" data-section-number="1.4" data-section-title="Reading Style">
+        <h3 class="section-heading" id="reading-style-title"><span class="section-number">1.4</span> <span class="section-name">Reading Style</span>
+</h3>
+        <p class="hint">Choose the delivery style without changing the trained speaker, regional dialect, voice type, or selected pitch/tempo cell. Style can affect phrasing, emphasis and timbre, not the grid's fixed tempo.</p>
+        <section id="style-library" class="subsection" data-section-number="1.4.0" data-section-title="Delivery Style Library" aria-labelledby="style-library-heading"><h4 class="section-heading" id="style-library-heading"><span class="section-number">1.4.0</span> <span class="section-name">Delivery Style Library</span>
+</h4>
+<div class="style-grid" id="reading-style-grid" role="group" aria-label="Choose reading delivery style"></div>
+<div class="style-selected" aria-live="polite"><strong id="reading-style-name">Evening News</strong><p id="reading-style-description">Balanced television newscast.</p><span id="reading-style-meta" class="micro">Independent reading delivery</span></div>
+</section>
+<details class="tune-section" id="control-prosody" data-section-number="1.4.1" data-section-title="Expression &amp; Emphasis">
+      <summary class="section-heading" id="reading-title"><span class="section-number">1.4.1</span> <span class="section-name">Expression &amp; Emphasis</span>
+</summary>
+      <p class="hint">Based on speech-prosody research: important words receive longer duration and subtle prominence; joyful replies become quicker and brighter; serious or insistent statements become measured; natural phrase endings and breaths help narration flow. Small pitch adjustments are limited to preserve Vietnamese lexical tones.</p>
+      <label class="label" for="prosody-mode">Automatic Reading Expression</label>
+      <select class="select" id="prosody-mode" aria-label="Automatic reading expression">
+        <option value="natural" selected>Natural Newsreader · recommended</option>
+        <option value="expressive">Expressive Storytelling · stronger contrast</option>
+        <option value="story">Cinematic Storytelling · suspense &amp; scene changes</option>
+        <option value="documentary">Documentary · measured, precise storytelling</option>
+        <option value="poetry">Spoken Poetry · musical rhythm, not singing</option>
+        <option value="restrained">Restrained News · subtle expression</option>
+        <option value="off">Off · original delivery timing</option>
+      </select>
+      <div class="reading-examples" style="margin-top:12px">
+        <span>🎯 <b>Word focus</b><small>Longer, clearer key words</small></span>
+        <span>😊 <b>Happy / serious</b><small>Rhythm + gentle pitch</small></span>
+        <span>🌎 <b>Other languages</b><small>Slower + clearer + louder</small></span>
+      </div>
+      <div class="prosody-guide"><b>Explicit emphasis:</b> write <code>[[rất quan trọng]]</code> or <code>**rất quan trọng**</code> in your script. The marks are removed before speaking. Great for names, numbers and crucial announcements. Other emphasis is inferred conservatively from context.</div>
+      <div class="prosody-preview" id="prosody-plan" role="status" aria-live="polite">Reading plan will appear here as you write.</div>
+      
+    </details>
+<details class="tune-section" id="control-human" data-section-number="1.4.2" data-section-title="Natural Speech, Fillers &amp; Repeats">
+      <summary class="section-heading" id="human-speech-title"><span class="section-number">1.4.2</span> <span class="section-name">Natural Speech, Fillers &amp; Repeats</span>
+</summary>
+      <p class="hint">Real conversation includes quiet hesitation, small restarts and occasional filler sounds. Newsroom mode keeps the script exact and uses gentle timing changes; conversational modes can add rare <b>ờ / ừm</b> sounds and repeat short transition phrases without changing names, numbers, or facts. Direct quotations are protected from automatic additions.</p>
+      <section id="human-mode-options" class="subsection" data-section-number="1.4.2.0" data-section-title="Conversation Mode" aria-labelledby="human-mode-options-heading"><h5 class="section-heading" id="human-mode-options-heading"><span class="section-number">1.4.2.0</span> <span class="section-name">Conversation Mode</span>
+</h5>
+<label class="label" for="human-mode">Natural Speech Realism</label>
+<select class="select" id="human-mode" aria-label="Natural speech realism">
+        <option value="broadcast" selected>Broadcast Natural · clean news, subtle pauses</option>
+        <option value="light">Conversational · very occasional fillers and re-reads</option>
+        <option value="radio">Radio Host · spontaneous, warm conversation</option>
+        <option value="interview">Interview · more hesitations and restarts</option>
+        <option value="off">Off · no added human speech details</option>
+      </select>
+<div class="reading-examples" style="margin-top:12px">
+        <span>🗣 <b>Soft fillers</b><small>ờ / ừm when appropriate</small></span>
+        <span>🔁 <b>Self-correction</b><small>Unclear mumbled attempt → long pause → very slow, loud correction</small></span>
+        <span>🎚 <b>Natural rhythm</b><small>Variable pauses, no exaggerated pitch</small></span>
+      </div>
+<div class="prosody-guide"><b>Optional direct control:</b> type <code>{{filler:ờ}}</code> for an intentional hesitation, <code>{{repeat:TV}}</code> for an intentionally indistinct first attempt, a long restart pause, then a clear, extra-slow, strongly amplified second reading, or <code>{{pause}}</code> for a hesitation pause. The tags are not spoken or shown in live captions. Automatic speech remains factual; intentional {{repeat:...}} mumbles an indistinct attempt without pausing inside words, then pauses before the complete and extra-slow corrected reading with substantially higher volume.</div>
+<div id="human-preview" class="prosody-preview" aria-live="polite">Delivery plan will appear here as you write.</div>
+</section>
+<section id="control-fillers" class="subsection" data-section-number="1.4.2.1" data-section-title="Filler Speech" aria-labelledby="control-fillers-heading"><h5 class="section-heading" id="control-fillers-heading"><span class="section-number">1.4.2.1</span> <span class="section-name">Filler Speech</span>
+</h5>
+<div class="tune-grid"><label class="tune-field" for="tune-fillerGainPercent"><span>Filler relative speech level</span><div class="tune-value"><input id="tune-fillerGainPercent" data-tuning-key="fillerGainPercent" type="number" inputmode="decimal" min="15" max="120" step="1" value="66"><small>%</small></div><em>66% is the softer current voice. Lower is quieter.</em></label>
+<label class="tune-field" for="tune-fillerDurationPercent"><span>Filler spoken duration</span><div class="tune-value"><input id="tune-fillerDurationPercent" data-tuning-key="fillerDurationPercent" type="number" inputmode="decimal" min="70" max="200" step="5" value="100"><small>%</small></div><em>100% retains the slower v5.36.1 filler. Raise to speak it more slowly.</em></label>
+<label class="tune-field" for="tune-fillerFadeMs"><span>Filler end fade-out</span><div class="tune-value"><input id="tune-fillerFadeMs" data-tuning-key="fillerFadeMs" type="number" inputmode="decimal" min="0" max="350" step="10" value="170"><small>ms</small></div><em>Gentle taper preserves at least 94% of the voiced tail under global articulation.</em></label>
+<label class="tune-field" for="tune-autoFillerRatePercent"><span>Automatic filler frequency</span><div class="tune-value"><input id="tune-autoFillerRatePercent" data-tuning-key="autoFillerRatePercent" type="number" inputmode="decimal" min="0" max="200" step="5" value="100"><small>%</small></div><em>Scale only in conversational/radio/interview modes. 0 disables automatic insertion.</em></label>
+<label class="tune-field" for="pause-filler"><span>Pause after filler</span><div class="tune-value"><input id="pause-filler" data-pause-key="filler" type="number" inputmode="decimal" min="0" max="1500" step="5" value="180"><small>ms</small></div><em>This is an actual speech-timeline pause, included in WAV.</em></label>
+</div>
+</section>
+<section id="control-repeats" class="subsection" data-section-number="1.4.2.2" data-section-title="Repeated Words &amp; Corrections" aria-labelledby="control-repeats-heading"><h5 class="section-heading" id="control-repeats-heading"><span class="section-number">1.4.2.2</span> <span class="section-name">Repeated Words &amp; Corrections</span>
+</h5>
+<div class="tune-grid"><label class="tune-field" for="tune-repeatFirstGainPercent"><span>First repeat volume</span><div class="tune-value"><input id="tune-repeatFirstGainPercent" data-tuning-key="repeatFirstGainPercent" type="number" inputmode="decimal" min="40" max="125" step="1" value="88"><small>%</small></div></label>
+<label class="tune-field" for="tune-repeatSecondGainPercent"><span>Corrected repeat volume</span><div class="tune-value"><input id="tune-repeatSecondGainPercent" data-tuning-key="repeatSecondGainPercent" type="number" inputmode="decimal" min="75" max="180" step="1" value="134"><small>%</small></div></label>
+<label class="tune-field" for="tune-autoRepeatRatePercent"><span>Automatic re-read frequency</span><div class="tune-value"><input id="tune-autoRepeatRatePercent" data-tuning-key="autoRepeatRatePercent" type="number" inputmode="decimal" min="0" max="200" step="5" value="100"><small>%</small></div><em>Direct {{repeat:...}} still works even at zero.</em></label>
+<label class="pause-field" for="pause-repeat"><span>Repeat restart · between takes</span><div><input id="pause-repeat" data-pause-key="repeat" type="number" inputmode="numeric" min="0" max="1500" step="5" value="720"><small>ms</small></div></label>
+</div>
+</section>
+</details>
+</section>
+      <section class="cast-selected" id="cast-selected-profile" aria-live="polite" data-section-number="1.5" data-section-title="ON AIR · SELECTED PROFILE" aria-labelledby="cast-selected-profile-heading">
+        <div><h3 class="section-heading" id="cast-selected-profile-heading"><span class="section-number">1.5</span> <span class="section-name">ON AIR · SELECTED PROFILE</span>
+</h3><strong id="cast-selected-name">Southern · Mezzo</strong><p id="cast-selected-description">Derived from a trained Southern female speaker.</p><div id="cast-selected-meta" class="micro">Reading style · pitch · tempo · gain</div></div>
+        <button type="button" class="subbtn" id="preview-cast" disabled>▶ Preview Voice</button>
+      </section>
+    </section>
+<section id="section-timing" class="panel studio-category" data-section-number="2.0" data-section-title="Speech Timing &amp; Pauses" aria-labelledby="section-timing-heading"><h2 class="section-heading" id="section-timing-heading"><span class="section-number">2.0</span> <span class="section-name">Speech Timing &amp; Pauses</span>
+</h2>
+<p class="hint">Control phrase endings, word boundaries and pauses. Generate again to hear timing changes.</p>
+<details class="tune-section" id="control-endings" data-section-number="2.1" data-section-title="Commas, Endings &amp; Release"><summary class="section-heading"><span class="section-number">2.1</span> <span class="section-name">Commas, Endings &amp; Release</span>
+</summary><p class="micro">The release is voiced neural duration, never inserted silence. The hard comma split prevents the next word from entering the preceding segment. The original punctuation pauses remain separately editable.</p><section id="release-controls" class="subsection" data-section-number="2.1.0" data-section-title="Speech-End Release" aria-labelledby="release-controls-heading"><h5 class="section-heading" id="release-controls-heading"><span class="section-number">2.1.0</span> <span class="section-name">Speech-End Release</span>
+</h5>
+<div class="tune-grid"><label class="tune-field" for="tune-segmentReleaseMs"><span>Speech end release allowance</span><div class="tune-value"><input id="tune-segmentReleaseMs" data-tuning-key="segmentReleaseMs" type="number" inputmode="decimal" min="0" max="600" step="1" value="5"><small>ms</small></div><em>Maximum extra neural speech-duration allowance. With 0 ending words selected, no extra speech duration is applied.</em></label>
+<label class="tune-field" for="tune-releaseWords"><span>Limit extension to final words</span><div class="tune-value"><input id="tune-releaseWords" data-tuning-key="releaseWords" type="number" inputmode="decimal" min="0" max="3" step="1" value="0"><small>words</small></div><em>0 disables extension entirely; 1–3 allows voiced vowels of only the ending words to be lengthened.</em></label>
+</div>
+</section>
+<section id="comma-controls" class="subsection" data-section-number="2.1.1" data-section-title="Comma Protection &amp; Ending Words" aria-labelledby="comma-controls-heading"><h5 class="section-heading" id="comma-controls-heading"><span class="section-number">2.1.1</span> <span class="section-name">Comma Protection &amp; Ending Words</span>
+</h5>
+<div class="tune-grid"><label class="tune-switch"><input id="tune-hardCommaBoundary" data-tuning-key="hardCommaBoundary" type="checkbox" checked><span><b>Protect every ordinary comma as its own neural segment</b><small>Recommended ON. Numeric commas remain protected by the existing number parser.</small></span></label>
+<label class="tune-field" for="tune-commaDurationPercent"><span>Pre-comma word duration</span><div class="tune-value"><input id="tune-commaDurationPercent" data-tuning-key="commaDurationPercent" type="number" inputmode="decimal" min="100" max="200" step="1" value="139"><small>%</small></div><em>139% is the current comma-word duration preset.</em></label>
+<label class="tune-field" for="tune-commaGainPercent"><span>Pre-comma word level</span><div class="tune-value"><input id="tune-commaGainPercent" data-tuning-key="commaGainPercent" type="number" inputmode="decimal" min="80" max="160" step="1" value="120"><small>%</small></div><em>Relative to the rest of the phrase; mastering prevents clipping.</em></label>
+<label class="tune-field" for="tune-commaClickFadeMs"><span>Internal comma click-safe fade</span><div class="tune-value"><input id="tune-commaClickFadeMs" data-tuning-key="commaClickFadeMs" type="number" inputmode="decimal" min="0" max="10" step="1" value="1"><small>ms</small></div><em>Affects a comma inside a shared phrase only. Default is 1 ms.</em></label>
+</div>
+</section>
+<section id="period-controls" class="subsection" data-section-number="2.1.2" data-section-title="Period Ending Words" aria-labelledby="period-controls-heading"><h5 class="section-heading" id="period-controls-heading"><span class="section-number">2.1.2</span> <span class="section-name">Period Ending Words</span>
+</h5>
+<div class="tune-grid"><label class="tune-field" for="tune-periodDurationPercent"><span>Pre-period word duration</span><div class="tune-value"><input id="tune-periodDurationPercent" data-tuning-key="periodDurationPercent" type="number" inputmode="decimal" min="100" max="220" step="1" value="152"><small>%</small></div></label>
+<label class="tune-field" for="tune-periodGainPercent"><span>Pre-period word level</span><div class="tune-value"><input id="tune-periodGainPercent" data-tuning-key="periodGainPercent" type="number" inputmode="decimal" min="80" max="160" step="1" value="128"><small>%</small></div></label>
+</div>
+</section>
+</details>
+<details class="tune-section" id="pause-studio" data-section-number="2.2" data-section-title="Rhythm &amp; Pause Controls">
+ <summary class="section-heading"><span class="section-number">2.2</span> <span class="section-name">Rhythm &amp; Pause Controls</span>
+</summary>
+ <p class="micro">Use Natural Vietnamese for smoother everyday narration. Historical V5.34 and V5.33 timing profiles are still available below. Your custom pause values are retained; generate again to hear a timing change.</p>
+ <section id="pause-presets" class="subsection" data-section-number="2.2.0" data-section-title="Pause Presets &amp; Pacing" aria-labelledby="pause-presets-heading"><h4 class="section-heading" id="pause-presets-heading"><span class="section-number">2.2.0</span> <span class="section-name">Pause Presets &amp; Pacing</span>
+</h4>
+<div><label class="label" for="punct-mode">Punctuation &amp; Natural Pauses</label><select class="select" id="punct-mode"><option value="natural" selected>Natural · clear phrase boundaries</option><option value="dramatic">Storytelling · longer dramatic pauses</option><option value="subtle">Fast News · shorter pauses</option></select></div>
+<div class="pause-actions"><button id="pause-natural" class="pill" type="button">Natural Vietnamese · recommended</button><button id="pause-restore" class="pill" type="button">Restore Original Pauses</button><button id="pause-v533" class="pill" type="button">Reset to V5.33 Timing</button></div>
+<div class="pause-state" id="pause-status" aria-live="polite">Natural Vietnamese active · connected phrases and consistent pauses.</div>
+<p class="micro">Global refinement applies at least 0.60s sentence pauses, No pre-foreign-word pause; 0.16s commas and 0.60s questions. The final word before a comma or period is lengthened and lifted slightly for a clearer phrase ending. Single lines use at least 0.70s; blank lines ~0.90s. Names receive gentler timing, and unfinished phrases continue without a full sentence pause. TV still reads ti vi. Dates, times, amounts and percentages are read in Vietnamese; captions retain your script.</p>
+</section>
+<section id="pause-group-1" class="subsection" data-section-number="2.2.1" data-section-title="Names, Languages &amp; Letters" aria-labelledby="pause-group-1-heading"><h4 class="section-heading" id="pause-group-1-heading"><span class="section-number">2.2.1</span> <span class="section-name">Names, Languages &amp; Letters</span>
+</h4>
+<div class="pause-grid">
+  <label class="pause-field" for="pause-properName"><span>Proper name · before</span><div><input id="pause-properName" data-pause-key="properName" type="number" inputmode="numeric" min="0" max="1500" step="5" value="40"><small>ms</small></div></label>
+  <label class="pause-field" for="pause-english"><span>English word · before</span><div><input id="pause-english" data-pause-key="english" type="number" inputmode="numeric" min="0" max="1500" step="5" value="70"><small>ms</small></div></label>
+  <label class="pause-field" for="pause-foreign"><span>Other foreign word · before</span><div><input id="pause-foreign" data-pause-key="foreign" type="number" inputmode="numeric" min="0" max="1500" step="5" value="0"><small>ms</small></div></label>
+  <label class="pause-field" for="pause-foreignAfter"><span>Other foreign word · after</span><div><input id="pause-foreignAfter" data-pause-key="foreignAfter" type="number" inputmode="numeric" min="0" max="1500" step="5" value="0"><small>ms</small></div></label>
+  <label class="pause-field" for="pause-abbr"><span>Abbreviation · before</span><div><input id="pause-abbr" data-pause-key="abbr" type="number" inputmode="numeric" min="0" max="1500" step="5" value="65"><small>ms</small></div></label>
+  <label class="pause-field" for="pause-acronym"><span>Word acronym · before</span><div><input id="pause-acronym" data-pause-key="acronym" type="number" inputmode="numeric" min="0" max="1500" step="5" value="65"><small>ms</small></div></label>
+  <label class="pause-field" for="pause-letterBefore"><span>Spelled letter · before</span><div><input id="pause-letterBefore" data-pause-key="letterBefore" type="number" inputmode="numeric" min="0" max="1500" step="5" value="35"><small>ms</small></div></label>
+  <label class="pause-field" for="pause-letterAfter"><span>Spelled letter · after</span><div><input id="pause-letterAfter" data-pause-key="letterAfter" type="number" inputmode="numeric" min="0" max="1500" step="5" value="40"><small>ms</small></div></label>
+  </div>
+</section>
+<section id="pause-group-2" class="subsection" data-section-number="2.2.2" data-section-title="Punctuation" aria-labelledby="pause-group-2-heading"><h4 class="section-heading" id="pause-group-2-heading"><span class="section-number">2.2.2</span> <span class="section-name">Punctuation</span>
+</h4>
+<div class="pause-grid">
+  <label class="pause-field" for="pause-comma"><span>Comma · chunk ending</span><div><input id="pause-comma" data-pause-key="comma" type="number" inputmode="numeric" min="0" max="5000" step="5" value="150"><small>ms</small></div></label>
+  <label class="pause-field" for="pause-semicolon"><span>Semicolon · chunk ending</span><div><input id="pause-semicolon" data-pause-key="semicolon" type="number" inputmode="numeric" min="0" max="5000" step="5" value="240"><small>ms</small></div></label>
+  <label class="pause-field" for="pause-colon"><span>Colon · chunk ending</span><div><input id="pause-colon" data-pause-key="colon" type="number" inputmode="numeric" min="0" max="5000" step="5" value="220"><small>ms</small></div></label>
+  <label class="pause-field" for="pause-dash"><span>Dash · chunk ending</span><div><input id="pause-dash" data-pause-key="dash" type="number" inputmode="numeric" min="0" max="5000" step="5" value="210"><small>ms</small></div></label>
+  <label class="pause-field" for="pause-period"><span>Period · base ending</span><div><input id="pause-period" data-pause-key="period" type="number" inputmode="numeric" min="0" max="5000" step="5" value="360"><small>ms</small></div></label>
+  <label class="pause-field" for="pause-question"><span>Question · ending</span><div><input id="pause-question" data-pause-key="question" type="number" inputmode="numeric" min="0" max="5000" step="5" value="460"><small>ms</small></div></label>
+  <label class="pause-field" for="pause-exclaim"><span>Exclamation · ending</span><div><input id="pause-exclaim" data-pause-key="exclaim" type="number" inputmode="numeric" min="0" max="5000" step="5" value="380"><small>ms</small></div></label>
+  <label class="pause-field" for="pause-ellipsis"><span>Ellipsis · ending</span><div><input id="pause-ellipsis" data-pause-key="ellipsis" type="number" inputmode="numeric" min="0" max="5000" step="5" value="560"><small>ms</small></div></label>
+  <label class="pause-field" for="pause-parenOpen"><span>Opening parenthesis</span><div><input id="pause-parenOpen" data-pause-key="parenOpen" type="number" inputmode="numeric" min="0" max="5000" step="5" value="90"><small>ms</small></div></label>
+  <label class="pause-field" for="pause-parenClose"><span>Closing parenthesis</span><div><input id="pause-parenClose" data-pause-key="parenClose" type="number" inputmode="numeric" min="0" max="5000" step="5" value="100"><small>ms</small></div></label>
+  <label class="pause-field" for="pause-none"><span>No ending punctuation</span><div><input id="pause-none" data-pause-key="none" type="number" inputmode="numeric" min="0" max="5000" step="5" value="35"><small>ms</small></div></label>
+ </div>
+</section>
+<section id="pause-group-3" class="subsection" data-section-number="2.2.3" data-section-title="Paragraphs &amp; Progression" aria-labelledby="pause-group-3-heading"><h4 class="section-heading" id="pause-group-3-heading"><span class="section-number">2.2.3</span> <span class="section-name">Paragraphs &amp; Progression</span>
+</h4>
+<div class="pause-grid">
+  <label class="pause-field" for="pause-lineBreak"><span>Single line break · minimum</span><div><input id="pause-lineBreak" data-pause-key="lineBreak" type="number" inputmode="numeric" min="0" max="5000" step="5" value="620"><small>ms</small></div></label>
+  <label class="pause-field" for="pause-blankLine"><span>Blank line · minimum</span><div><input id="pause-blankLine" data-pause-key="blankLine" type="number" inputmode="numeric" min="0" max="5000" step="5" value="900"><small>ms</small></div></label>
+  <label class="pause-field" for="pause-progressiveStart"><span>First period · progressive minimum</span><div><input id="pause-progressiveStart" data-pause-key="progressiveStart" type="number" inputmode="numeric" min="0" max="5000" step="5" value="680"><small>ms</small></div></label>
+  <label class="pause-field" for="pause-progressiveGrowth"><span>Later period · growth ceiling</span><div><input id="pause-progressiveGrowth" data-pause-key="progressiveGrowth" type="number" inputmode="numeric" min="0" max="5000" step="5" value="1800"><small>ms</small></div></label>
+ </div>
+</section>
+<p class="micro">Pause values specify the silence added to the generated voice. Natural Vietnamese uses the same comma timing inside and between chunks. Storytelling styles can lengthen gaps; progressive stretching is optional and off in the natural preset. Separate letters and explicit repeats retain their markers.</p>
+<section id="pause-flow" class="subsection" data-section-number="2.2.4" data-section-title="Natural Flow &amp; Joining" aria-labelledby="pause-flow-heading"><h4 class="section-heading" id="pause-flow-heading"><span class="section-number">2.2.4</span> <span class="section-name">Natural Flow &amp; Joining</span>
+</h4>
+<div class="pause-flags">
+  <label><input type="checkbox" data-pause-key="naturalRhythm" checked> Natural Vietnamese phrase flow · gentler names, tone-conscious timing</label>
+  <label><input type="checkbox" data-pause-key="breathing" checked disabled> Natural interior breath/phrase breaks · always on</label>
+  <label><input type="checkbox" data-pause-key="progressive"> Progressive sentence-ending pauses</label>
+  <label><input type="checkbox" data-pause-key="internalCompression" disabled> Internal silence compression <span class="pause-flag-note">disabled by global articulation</span></label>
+  <label><input type="checkbox" data-pause-key="forcedJoin" disabled> Forced syllable joining &amp; phoneme caps <span class="pause-flag-note">disabled by global articulation</span></label>
+ </div>
+</section>
+</details>
+</section>
+<section id="section-script" class="panel studio-category" data-section-number="3.0" data-section-title="Script &amp; Pronunciation" aria-labelledby="section-script-heading"><h2 class="section-heading" id="section-script-heading"><span class="section-number">3.0</span> <span class="section-name">Script &amp; Pronunciation</span>
+</h2>
+<section class="subsection script-editor" aria-label="Text editor" data-section-number="3.1" data-section-title="Your Script" id="script-editor" aria-labelledby="section-3-1-heading">
+    <div class="panel-title"><h3 class="section-heading" id="section-3-1-heading"><span class="section-number">3.1</span> <span class="section-name">Your Script</span>
+</h3><span class="character" id="char-count">0 characters</span></div>
+    <label class="label" for="text" id="script-language-label">Type or paste English text</label>
+    <textarea id="text" class="editor" lang="en" spellcheck="false" placeholder="Enter English text here…">Good evening. This is Global TV. We bring you today’s headlines and the stories shaping our community.</textarea>
+    <div class="editor-tools"><div class="sample-buttons"><button class="pill" data-sample="news">News</button><button class="pill" data-sample="south">Community</button><button class="pill" data-sample="closing">Closing</button><button class="pill" data-sample="expression">Quotes &amp; Emotion</button><button class="pill" data-sample="prosody">Prosody Demo</button><button class="pill" data-sample="conversation">Conversation</button><button class="pill" data-sample="restarts">Repeat Demo</button></div><button class="pill" id="clear">Clear Text</button></div>
+    </section>
+<details class="sample-studio" id="sample-studio" data-section-number="3.2" data-section-title="Samples &amp; Test Text">
+      <summary class="section-heading"><span class="section-number">3.2</span> <span class="section-name">Samples &amp; Test Text</span>
+</summary>
+      <p class="micro">Choose a full sample, edit any wording, paste your own text, and insert it into the main script. The sample is editable; it never overwrites your script until you press Use in Script.</p>
+      <label class="label" for="sample-choice">Sample collection</label>
+      <select class="select" id="sample-choice"><option value="punctuation">Punctuation Torture Test · ! ? … ; : —</option><option value="international">International Names · English, French, Chinese</option><option value="storytelling">Storytelling · suspense, emotion, dialogue</option><option value="poetry">Poetic Reading · lyrical cadence</option><option value="interview">Newsroom Interview · quotations and titles</option><option value="science">Science &amp; Numbers · dates, amounts, acronyms</option><option value="saved">My Saved Sample · personal draft</option></select>
+      <textarea id="sample-text" class="editor sample-text" spellcheck="false" lang="vi" aria-label="Editable sample text"></textarea>
+      <div class="sample-actions"><button class="pill" id="use-sample" type="button">Use in Script</button><button class="pill" id="append-sample" type="button">Append to Script</button><button class="pill" id="copy-sample" type="button">Copy</button><button class="pill" id="paste-sample" type="button">Paste</button><button class="pill" id="save-sample" type="button">Save Sample</button></div>
+      <p class="micro" id="sample-feedback" role="status" aria-live="polite">Sample text is fully editable. English samples use Kokoro; Vietnamese samples use the existing Vietnamese voice.</p>
+    </details>
+<details class="tune-section" id="control-pronunciation" data-section-number="3.3" data-section-title="Pronunciation &amp; Language">
+      <summary class="section-heading" id="pronunciation-title"><span class="section-number">3.3</span> <span class="section-name">Pronunciation &amp; Language</span>
+</summary>
+      <p class="hint" style="margin:6px 0 11px">Vietnamese is spoken as written. Unfamiliar English words are interpreted by English sound rules, then adapted to the Vietnamese voice. Acronyms use letter names; TV is always pronounced ti vi by default, with custom pronunciations taking priority. Your script remains unchanged.</p>
+      <section id="language-options" class="subsection" data-section-number="3.3.0" data-section-title="English &amp; Acronyms" aria-labelledby="language-options-heading"><h4 class="section-heading" id="language-options-heading"><span class="section-number">3.3.0</span> <span class="section-name">English &amp; Acronyms</span>
+</h4>
+<label class="auto-language-row" for="auto-english"><input type="checkbox" id="auto-english" checked><span><b>English words adapted to Vietnamese sounds</b><small>English dictionary removed. Vietnamese stays intact; English pronunciation and timing remain adjustable.</small></span></label>
+<div class="auto-language-row auto-language-secondary"><label for="acronym-style" class="micro">Abbreviation letters</label><select id="acronym-style" class="select"><option value="english" selected>English letter names (TV → ti vi)</option><option value="vietnamese">Vietnamese letter names (other abbreviations)</option></select></div>
+</section>
+<section id="pronunciation-dictionary" class="subsection" data-section-number="3.3.1" data-section-title="Custom Pronunciation" aria-labelledby="pronunciation-dictionary-heading"><h4 class="section-heading" id="pronunciation-dictionary-heading"><span class="section-number">3.3.1</span> <span class="section-name">Custom Pronunciation</span>
+</h4>
+<label class="label" for="pronunciation-rules">Custom pronunciation · one rule per line (optional)</label>
+<textarea id="pronunciation-rules" class="editor" lang="vi" spellcheck="false" rows="4" placeholder="Optional: Brand = custom spoken form" style="min-height:120px;font-size:14px;line-height:1.55"></textarea>
+<div class="micro" style="margin:7px 0 9px">Custom override format: <b>Original text = Vietnamese pronunciation</b>. English words use sound rules without a dictionary. Natural Vietnamese gently separates complete names and foreign words. Adjust every pause in 2.2; custom pronunciations take priority. Vietnamese syllables keep their written tones.</div>
+<div class="compact" style="justify-content:space-between">
+        <span id="pronunciation-preview" class="pronunciation-preview" role="status" aria-live="polite">Preview: Global TV and breaking news</span>
+        <button id="reset-pronunciation" type="button" class="pill">Restore Defaults</button>
+      </div>
+</section>
+<section id="language-clarity" class="subsection" data-section-number="3.3.2" data-section-title="Enunciation &amp; Proper Names" aria-labelledby="language-clarity-heading"><h4 class="section-heading" id="language-clarity-heading"><span class="section-number">3.3.2</span> <span class="section-name">Enunciation &amp; Proper Names</span>
+</h4>
+<div><label class="label" for="clarity-mode">Enunciation &amp; Proper Names</label><select class="select" id="clarity-mode"><option value="clear" selected>Natural Clear · recommended</option><option value="extra">Extra Clear · deliberate diction</option><option value="original">Original · minimal processing</option></select></div>
+</section>
+</details>
+</section>
+<section id="section-audio" class="panel studio-category" data-section-number="4.0" data-section-title="Generate, Listen &amp; Export" aria-labelledby="section-audio-heading"><h2 class="section-heading" id="section-audio-heading"><span class="section-number">4.0</span> <span class="section-name">Generate, Listen &amp; Export</span>
+</h2>
+<section id="generate-recording" class="subsection" data-section-number="4.1" data-section-title="Generate Complete Recording" aria-labelledby="generate-recording-heading"><h4 class="section-heading" id="generate-recording-heading"><span class="section-number">4.1</span> <span class="section-name">Generate Complete Recording</span>
+</h4>
+<div class="actions"><button class="mainbtn" id="play">✦ GENERATE ENGLISH VOICE</button><button class="control" id="stop" title="Stop voice-over generation" aria-label="Stop AI voice-over generation">■ <span class="small-hide">Stop</span></button></div>
+<section class="generation-panel" aria-label="Voice-over generation status" id="generation-monitor" data-section-number="4.1.0" data-section-title="Generation Monitor" aria-labelledby="generation-monitor-heading">
+     <div class="generation-top"><h4 class="section-heading" id="generation-monitor-heading"><span class="section-number">4.1.0</span> <span class="section-name">Generation Monitor</span>
+</h4><span id="generation-state">READY</span></div>
+     <div class="generation-progress" id="generation-progress" aria-live="polite">The complete recording will be generated before playback is enabled.</div>
+     <div class="generation-sentence" id="generation-caption" aria-live="off"></div>
+     <div class="micro" id="generation-metrics">Neural stage timing, real-time factor, cache reuse, and archive status appear here.</div>
+    </section>
+<div class="audio-bar" id="wave" aria-hidden="true"></div>
+<div class="engine"><span id="engine-dot" class="dot good"></span><span id="engine-label">English Kokoro · on-device synthesis</span></div>
+<div id="notice" class="notice" role="status" aria-live="polite">English voice generation runs on this device. Kokoro downloads on the first recording; Vietnamese remains available in Voice language.</div>
+<button class="subbtn" style="margin-top:10px;min-height:42px" id="cancel-ai" disabled>■ Stop Voice-Over Generation</button>
+</section>
+<section class="subsection" id="control-quality" aria-labelledby="quality-title" data-section-number="4.2" data-section-title="Audio Enhancement &amp; Output">
+      <h3 class="section-heading" id="quality-title"><span class="section-number">4.2</span> <span class="section-name">Audio Enhancement &amp; Output</span>
+</h3>
+      <p class="hint">Enhancement and output level apply after the complete recording is generated, during playback and WAV export. Voice texture is in 2.3.0.1.</p>
+<div class="two"><div>
+          <label class="label" for="ai-cleanup">Audio Enhancement</label>
+          <select class="select" id="ai-cleanup">
+            <option value="clean">Studio Clean · gentle cleanup</option>
+            <option value="warm" selected>Warm &amp; Soft · default</option>
+            <option value="raw">Off · original waveform</option>
+          </select>
+          <span class="micro">Changes apply to your next replay/export without neural regeneration.</span>
+        </div>
+<div>
+          <label class="label" for="ai-volume">Output Level</label>
+          <select class="select" id="ai-volume">
+            <option value="0.80">Gentle</option>
+            <option value="0.92">Balanced</option>
+            <option value="0.98" selected>Louder · safe peak · default</option>
+          </select>
+        </div>
+</div>
+<div id="quality-meter" class="quality-meter" aria-live="polite">Audio processing is always enhanced. Finish generating the recording, then listen or download its WAV.</div>
+</section>
+<section id="recording-settings" class="subsection" data-section-number="4.3" data-section-title="Recording &amp; WAV Settings" aria-labelledby="recording-settings-heading"><h4 class="section-heading" id="recording-settings-heading"><span class="section-number">4.3</span> <span class="section-name">Recording &amp; WAV Settings</span>
+</h4>
+<div>
+          <label class="label" for="ai-export-bits">WAV Export Quality</label>
+          <select class="select" id="ai-export-bits">
+            <option value="16">16-bit PCM · smaller</option>
+            <option value="24" selected>24-bit PCM · editing master</option>
+          </select>
+        </div>
+<div class="auto-language-row" style="margin-top:12px"><span><b>Complete source recording is always retained</b><small>Neural generation runs continuously with no playback gate. Float32 chunks are archived while synthesis continues, and unchanged phrases can use a 24 MB session cache. Playback and WAV export become available only after every chunk is complete.</small></span></div>
+</section>
+<section id="finished-recording" class="subsection" data-section-number="4.4" data-section-title="Your Recording" aria-labelledby="finished-recording-heading"><h4 class="section-heading" id="finished-recording-heading"><span class="section-number">4.4</span> <span class="section-name">Your Recording</span>
+</h4>
+<p id="recording-empty" class="micro">Your recording appears here only after the full voice-over has been generated and archived.</p>
+<div class="hidden" id="ai-audio" aria-label="Finished enhanced recording">
+      <label class="label" for="audio">Finished Recording</label>
+      <div class="compact" style="margin-top:9px"><button class="subbtn" id="listen-recording">▶ Listen Recording</button><button class="subbtn" id="save-wav">⬇ Save 24-bit WAV</button></div>
+      <audio id="audio" controls preload="none" class="hidden" style="margin-top:12px;width:100%" aria-label="Enhanced AI recording"></audio>
+      <div class="micro" id="audio-info" style="margin-top:8px"></div>
+    </div>
+</section>
+</section>
+<section class="panel studio-category" id="ai-panel" aria-label="Vietnamese AI voice settings" data-section-number="5.0" data-section-title="Setup &amp; App Settings" aria-labelledby="ai-panel-heading">
+    <h2 class="section-heading" id="ai-panel-heading"><span class="section-number">5.0</span> <span class="section-name">Setup &amp; App Settings</span>
+</h2>
+<section class="ai-startup" aria-label="Automatic model startup" role="status" data-section-number="5.1" data-section-title="AI Model &amp; Storage" id="section-5-1" aria-labelledby="section-5-1-heading">
+      <div class="compact" style="justify-content:space-between;gap:8px">
+        <h3 style="font-size:13px;color:#e6f8ef" class="section-heading" id="section-5-1-heading"><span class="section-number">5.1</span> <span class="section-name">AI Model &amp; Storage</span>
+</h3>
+        <button class="pill hidden" id="retry-model" type="button">↻ Retry AI Setup</button>
+      </div>
+      <div class="ai-steps"><span id="step-1">1 · Load model</span><span id="step-2">2 · Initialize</span><span id="step-3">3 · Recording ready</span></div>
+      <div class="progress" id="ai-progress"><span id="ai-fill"></span></div><div class="micro" id="ai-progress-text" aria-live="polite">Checking saved AI model files…</div>
+      <div class="storage-status" id="ai-storage-mode" role="status" aria-live="polite">Checking browser model storage…</div>
+    <div class="install-hint" id="ai-help">English Kokoro loads when you first generate an English recording. The Vietnamese model loads when you select Vietnamese. HTTPS deployments can reuse browser storage.</div>
+</section>
+<section class="subsection" id="control-performance" aria-labelledby="performance-title" data-section-number="5.2" data-section-title="Device Performance">
+      <h3 class="section-heading" id="performance-title"><span class="section-number">5.2</span> <span class="section-name">Device Performance</span>
+</h3>
+      <p class="hint" style="margin:5px 0 11px">The first and later chunks now use the same larger context because playback waits for final completion. This reduces repeated model work. The app reports neural stage timing and real-time factor (RTF; below 1 means generation is faster than the final audio). Results depend on your phone; all speech runs on-device.</p>
+      <label class="label" for="ai-performance">Phone Performance Mode</label>
+      <select class="select" id="ai-performance">
+        <option value="eco">Low Power · 128-character context</option>
+        <option value="balanced" selected>Balanced · 224-character context</option>
+        <option value="fast">Faster · 320-character context, higher peak memory</option>
+      </select>
+      <div id="ai-worker-status" class="worker-status" role="status">Kokoro starts when you generate English; the Vietnamese worker loads when selected.</div>
+      <div class="perf-readout" id="ai-performance-metrics" aria-live="polite">Model initialization happens once per open session. Synthesis progress and elapsed time will appear here.</div>
+       </section>
+<details class="tune-section" id="control-engine" data-section-number="5.3" data-section-title="Synthesis, Chunking &amp; Cache"><summary class="section-heading"><span class="section-number">5.3</span> <span class="section-name">Synthesis, Chunking &amp; Cache</span>
+</summary><p class="micro">Low Power / Balanced / Faster select one full-size context for every chunk. Set the chunk size to 0 for the selected preset. Larger chunks reduce repeated model setup but use more peak memory.</p><div class="tune-grid"><label class="tune-field" for="tune-chunkChars"><span>Voice-over chunk size</span><div class="tune-value"><input id="tune-chunkChars" data-tuning-key="chunkChars" type="number" inputmode="decimal" min="0" max="320" step="8" value="0"><small>chars</small></div><em>0 uses the selected device mode; the same limit applies from the first chunk onward.</em></label><label class="tune-switch"><input id="tune-cacheEnabled" data-tuning-key="cacheEnabled" type="checkbox" checked><span><b>Reuse unchanged synthesized speech within this tab</b><small>Up to 24 MB of original audio cache; generation controls are part of the cache key.</small></span></label></div></details>
+<section class="subsection" id="studio-tuning-panel" aria-labelledby="studio-tuning-title" data-section-number="5.4" data-section-title="Settings Profiles &amp; Defaults">
+ <h3 class="section-heading" id="studio-tuning-title"><span class="section-number">5.4</span> <span class="section-name">Settings Profiles &amp; Defaults</span>
+</h3>
+ <p class="hint">Export or import all voice, timing, pronunciation and audio settings. Controls save automatically in this browser.</p>
+<p class="tune-status" id="studio-tuning-status" role="status" aria-live="polite">Current v5.38.0 settings selected; center is Medium · 1.40× · 86% gain.</p>
+<div class="tune-actions">
+  <button id="tune-reset" class="pill" type="button">Restore Voice Controls to v5.38.0 Defaults</button>
+  <button id="tune-export" class="pill" type="button">Export All Settings JSON</button>
+  <label class="pill tune-import" for="tune-import-file">Import Settings JSON<input type="file" id="tune-import-file" accept="application/json,.json" aria-label="Import Global TV Voice Studio settings"></label>
+ </div>
+</section>
+</section>
+</div>
+</div>
+<footer class="footer">GLOBAL TV · VOICE STUDIO V5.46.0 · OPEN-WEIGHT ENGLISH + VIETNAMESE · 24-BIT WAV</footer>
+</main>
+<script id="globaltv-embedded-model" type="application/json"></script>
+<script id="globaltv-prep-worker-code" type="text/plain"></script>
+<script id="globaltv-export-worker-code" type="text/plain"></script>
+<script id="globaltv-worker-code" type="text/plain"></script>
+<script src="./vietnamese-numbers.js" defer></script>
+<script src="./globaltv-app.js" defer></script>
+</body>
+</html>

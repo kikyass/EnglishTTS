@@ -1,0 +1,85 @@
+{
+  "liveModelChecks": "passed",
+  "report": [
+    {
+      "speaker": 0,
+      "pitch": -1,
+      "cadence": {
+        "words": 13,
+        "targetWpm": 122.5,
+        "speechSeconds": 6.37372997566552,
+        "speechWpm": 122.37732112561851,
+        "constrained": false
+      },
+      "seconds": 7.398708333333333,
+      "estimatedWpmIncludingPauses": 105.42380708344362,
+      "peak": 0.7836523056030273,
+      "rms": 0.1545936525835509,
+      "generationSeconds": 10.587531206
+    },
+    {
+      "speaker": 1,
+      "pitch": 0,
+      "cadence": {
+        "words": 13,
+        "targetWpm": 120,
+        "speechSeconds": 6.506666666666667,
+        "speechWpm": 119.87704918032787,
+        "constrained": false
+      },
+      "seconds": 7.531666666666666,
+      "estimatedWpmIncludingPauses": 103.56273511838903,
+      "peak": 0.9422226548194885,
+      "rms": 0.14409028784587882,
+      "generationSeconds": 12.425994425
+    },
+    {
+      "speaker": 2,
+      "pitch": 1,
+      "cadence": {
+        "words": 13,
+        "targetWpm": 125,
+        "speechSeconds": 6.242155454534933,
+        "speechWpm": 124.95683673390882,
+        "constrained": false
+      },
+      "seconds": 7.267125,
+      "estimatedWpmIncludingPauses": 107.33267970483513,
+      "peak": 0.8639865517616272,
+      "rms": 0.09334069750346434,
+      "generationSeconds": 12.327173701
+    },
+    {
+      "speaker": 3,
+      "pitch": 0,
+      "cadence": {
+        "words": 13,
+        "targetWpm": 130,
+        "speechSeconds": 5.994666666666666,
+        "speechWpm": 130.11565836298934,
+        "constrained": false
+      },
+      "seconds": 7.019666666666667,
+      "estimatedWpmIncludingPauses": 111.11638729284391,
+      "peak": 0.7727822661399841,
+      "rms": 0.08643436637403547,
+      "generationSeconds": 9.863891595
+    },
+    {
+      "speaker": 4,
+      "pitch": -2,
+      "cadence": {
+        "words": 13,
+        "targetWpm": 127.5,
+        "speechSeconds": 6.106193542802989,
+        "speechWpm": 127.73915443923981,
+        "constrained": false
+      },
+      "seconds": 7.131166666666667,
+      "estimatedWpmIncludingPauses": 109.37901699114217,
+      "peak": 0.6214503645896912,
+      "rms": 0.06584213161378645,
+      "generationSeconds": 8.942785783
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "./index.html",
+  "name": "Global TV English and Vietnamese Voice Studio",
+  "short_name": "Global TV Voice",
+  "description": "On-device open-weight English and Vietnamese voice-over generation with final playback and WAV export",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#06101d",
+  "theme_color": "#081426",
+  "lang": "en",
+  "dir": "ltr"
+}

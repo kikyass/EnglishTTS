@@ -1,0 +1,12 @@
+{
+  "name": "globaltv-voice-studio",
+  "private": true,
+  "version": "5.46.0",
+  "scripts": {
+    "build": "node build_cloudflare.mjs",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.102.0"
+  }
+}
